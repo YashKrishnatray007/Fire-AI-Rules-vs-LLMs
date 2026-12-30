@@ -1,6 +1,6 @@
 # Fire AI assignment audit
 
-Offline regression suite passed 37 tests. The command is `python run.py`. Live evidence is reported only when a matching response exists for gemini-3.5-flash-lite.
+Offline regression suite passed 43 tests. The command is `python run.py`. Live evidence is reported only when a matching response exists for gemini-3.5-flash-lite.
 
 |PDF item|Status|Evidence and limits|
 |---|---|---|
@@ -8,7 +8,7 @@ Offline regression suite passed 37 tests. The command is `python run.py`. Live e
 |A2 · Three implementations|Implemented|project_a/tax.py evaluates explicit and Codex-compiled tables using a shared interpreter. project_a/llm.py runs Gemini at request time. Human review of the generated table remains a candidate responsibility.|
 |A3 · Natural language|Passed|50 descriptions including Hinglish. 20 full field sets and 30 questions checked. Parsing is limited to documented patterns.|
 |A4 · Accuracy, latency, cost, repeats and trace|Pending live data|Local measurements in RESULTS_A.md. Gemini scored 0/618 profiles with 0/10 repeat responses. The sample alone cannot establish full-suite accuracy.|
-|A5 · Law change|Partial|Both versions and a timed stale-policy replay exist. Prompt version selection is measured. Original human implementation time was not recorded. A model migration outcome requires real replies for both years.|
+|A5 · Law change|Partial|Both local paths passed activation, two-year replay and rollback. The report measures stale errors, blocked requests and prompt selection. Original human implementation time was not recorded. A model migration outcome requires real replies for both years.|
 |A6 · Design|Included|RESULTS_A.md covers 100,000 users, traceability, Budget rollout and rollback.|
 |B1 · Raw profile|Included|Annual 2023 NYC aggregates, 9,000 sampled records and example IDs. The sample is time-windowed.|
 |B2 · Controlled faults|Passed|12 injectors with seeded positions. Each labeled change is checked. A renamed column affects all rows.|

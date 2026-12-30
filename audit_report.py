@@ -47,7 +47,7 @@ def audit_report(test_count, cases, official, model, coverage, b):
         (
             "A5 · Law change",
             "Partial",
-            "Both versions and a timed stale-policy replay exist. Prompt version selection is measured. Original human implementation time was not recorded. A model migration outcome requires real replies for both years.",
+            "Both local paths passed activation, two-year replay and rollback. The report measures stale errors, blocked requests and prompt selection. Original human implementation time was not recorded. A model migration outcome requires real replies for both years.",
         ),
         (
             "A6 · Design",

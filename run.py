@@ -8,6 +8,7 @@ import time
 from pathlib import Path
 
 from audit_report import audit_report
+from budget_drill import change_report
 from check import cases, official
 from live import evaluate
 from project_a.llm import annual_brief
@@ -59,20 +60,6 @@ def tax_report(model, online):
                 f"|{label}|{y}|{exact}/{len(rows)}|{ref}|{len(repeats)}|{statistics.median(times):.1f} / {sorted(times)[int(0.95 * len(times))]:.1f}|0|Yes|"
             )
             assert exact == len(rows) and checked == len(refs) and len(repeats) == 1
-        stale = dict(policy)
-        stale["2025"] = policy["2024"]
-        errors = sum(
-            totals(calculate(r["input"], 2025, stale)) != r["expected"] for r in rows
-        )
-        start = time.perf_counter()
-        stale["2025"] = policy["2025"]
-        assert all(
-            totals(calculate(r["input"], 2025, stale)) == r["expected"] for r in rows
-        )
-        elapsed = (time.perf_counter() - start) * 1000
-        changes.append(
-            f"- {label} had {errors}/{len(rows)} silent mismatches with the FY 2024 schedule left active. Switching the schedule and replaying FY 2025 took {elapsed:.2f} ms."
-        )
     begin = time.perf_counter_ns()
     for year in (2024, 2025):
         text = annual_brief(year)
@@ -106,6 +93,7 @@ def tax_report(model, online):
         *changes,
         "- Query model uses the FY field and versioned text in brief.txt. No human migration time was recorded for any path. The timings above measure activation and tests only. A stale rebate or slab still produces plausible answers. For a salary of ₹1,275,000 the new regime should reach zero in FY 2025.",
         "",
+        *change_report(cases),
         "### Fault isolation",
         "",
         "Each row changes just one FY 2025 field in the explicit policy. The interpreter returned a number in every case. The regression suite caught the following silent errors. Timing covers restoring that field and rerunning the year. The three error counts overlap.",

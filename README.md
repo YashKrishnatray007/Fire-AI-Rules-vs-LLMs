@@ -10,6 +10,10 @@ Two Python projects with a local demo and a reproducible offline benchmark. Pyth
 2. Switch to **Data quality**. Change the batch and rate. Read the hybrid review queue to distinguish missed faults from control alerts. In **Audit CSV** download the sample and select it for upload. The chronology check should flag five reversed dates. The file stays on the loopback server in memory. The export contains alert positions and reasons. It omits raw fields.
 3. Run **Verify_projects.cmd** for offline regression tests and reports. The optional **Gemini_sample.cmd** prompts for a local key with hidden input. It requires a separate explicit RUN confirmation before any external request.
 
+## Reproduce the Budget change
+
+Run `python -B -m unittest test_budget -v` for six focused checks. The [Budget drill](RESULTS_A.md#budget-change-drill) compares using stale rules with stopping when a schedule is missing. It times activation and replay, then checks the previous year after rollback. Gemini comparisons require matched replies for the same profile across both years.
+
 ## Run from the repository root
 
 ```powershell

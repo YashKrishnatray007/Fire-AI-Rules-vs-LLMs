@@ -21,62 +21,62 @@ gemini-3.5-flash-lite samples use 20 rows per issue at 20% injection and one sha
 
 |Fault|Method|Recall|False alarm|Rows/s|Seconds/M|Estimated ₹/M|Explanation example|
 |---|---|---:|---:|---:|---:|---:|---|
-|schema|rule|100.0%|0.00%|45,741|21.86|0.061|Missing agency|
-|schema|stat|100.0%|0.00%|69,608|14.37|0.040|Missing agency|
-|schema|hybrid|100.0%|0.00%|19,808|50.48|0.140|Missing agency|
+|schema|rule|100.0%|0.00%|58,383|17.13|0.048|Missing agency|
+|schema|stat|100.0%|0.00%|72,807|13.73|0.038|Missing agency|
+|schema|hybrid|100.0%|0.00%|19,283|51.86|0.144|Missing agency|
 |schema|Gemini|—|—|—|—|—|Pending|
-|type|rule|100.0%|0.00%|46,281|21.61|0.060|Coordinate type differs from expected numeric type|
-|type|stat|100.0%|0.00%|74,509|13.42|0.037|Coordinate type differs from expected numeric type|
-|type|hybrid|100.0%|0.00%|19,630|50.94|0.142|Coordinate type differs from expected numeric type|
+|type|rule|100.0%|0.00%|60,488|16.53|0.046|Coordinate type differs from expected numeric type|
+|type|stat|100.0%|0.00%|75,466|13.25|0.037|Coordinate type differs from expected numeric type|
+|type|hybrid|100.0%|0.00%|19,742|50.65|0.141|Coordinate type differs from expected numeric type|
 |type|Gemini|—|—|—|—|—|Pending|
-|date|rule|100.0%|0.00%|46,531|21.49|0.060|Expected ISO date|
-|date|stat|100.0%|0.00%|75,076|13.32|0.037|Expected ISO date|
-|date|hybrid|100.0%|0.00%|19,648|50.89|0.141|Expected ISO date|
+|date|rule|100.0%|0.00%|60,978|16.40|0.046|Expected ISO date|
+|date|stat|100.0%|0.00%|74,593|13.41|0.037|Expected ISO date|
+|date|hybrid|100.0%|0.00%|19,938|50.15|0.139|Expected ISO date|
 |date|Gemini|—|—|—|—|—|Pending|
-|swap|rule|100.0%|0.00%|53,593|18.66|0.052|Outside NYC coordinate envelope|
-|swap|stat|100.0%|0.00%|72,114|13.87|0.039|Coordinate over four standard deviations from training mean|
-|swap|hybrid|100.0%|0.00%|20,088|49.78|0.138|Outside NYC coordinate envelope|
+|swap|rule|100.0%|0.00%|60,773|16.45|0.046|Outside NYC coordinate envelope|
+|swap|stat|100.0%|0.00%|76,114|13.14|0.036|Coordinate over four standard deviations from training mean|
+|swap|hybrid|100.0%|0.00%|19,976|50.06|0.139|Outside NYC coordinate envelope|
 |swap|Gemini|—|—|—|—|—|Pending|
-|exact|rule|100.0%|0.00%|57,051|17.53|0.049|Identical prior record with the same request key|
-|exact|stat|100.0%|0.00%|72,037|13.88|0.039|Identical prior record with the same request key|
-|exact|hybrid|100.0%|0.00%|19,642|50.91|0.141|Identical prior record with the same request key|
+|exact|rule|100.0%|0.00%|58,516|17.09|0.047|Identical prior record with the same request key|
+|exact|stat|100.0%|0.00%|75,134|13.31|0.037|Identical prior record with the same request key|
+|exact|hybrid|100.0%|0.00%|19,993|50.02|0.139|Identical prior record with the same request key|
 |exact|Gemini|—|—|—|—|—|Pending|
-|near|rule|100.0%|0.00%|58,538|17.08|0.047|Repeated key with 92% matching fields|
-|near|stat|100.0%|0.00%|72,911|13.72|0.038|Repeated key with 92% matching fields|
-|near|hybrid|100.0%|0.00%|19,645|50.90|0.141|Repeated key with 92% matching fields|
+|near|rule|100.0%|0.00%|58,649|17.05|0.047|Repeated key with 92% matching fields|
+|near|stat|100.0%|0.00%|72,937|13.71|0.038|Repeated key with 92% matching fields|
+|near|hybrid|100.0%|0.00%|20,073|49.82|0.138|Repeated key with 92% matching fields|
 |near|Gemini|—|—|—|—|—|Pending|
-|nulls|rule|0.0%|0.00%|58,201|17.18|0.048|No alert|
-|nulls|stat|100.0%|0.00%|72,317|13.83|0.038|NYPD missing descriptors 10/58|
-|nulls|hybrid|100.0%|0.00%|19,592|51.04|0.142|NYPD missing descriptors 10/58|
+|nulls|rule|0.0%|0.00%|61,780|16.19|0.045|No alert|
+|nulls|stat|100.0%|0.00%|76,603|13.05|0.036|NYPD missing descriptors 10/58|
+|nulls|hybrid|100.0%|0.00%|20,475|48.84|0.136|NYPD missing descriptors 10/58|
 |nulls|Gemini|—|—|—|—|—|Pending|
-|chronology|rule|100.0%|0.00%|60,218|16.61|0.046|Duration -300.0s below floor|
-|chronology|stat|100.0%|0.00%|74,519|13.42|0.037|Duration -300.0s below floor|
-|chronology|hybrid|100.0%|0.00%|19,436|51.45|0.143|Duration -300.0s below floor|
+|chronology|rule|100.0%|0.00%|58,841|17.00|0.047|Duration -300.0s below floor|
+|chronology|stat|100.0%|0.00%|76,737|13.03|0.036|Duration -300.0s below floor|
+|chronology|hybrid|100.0%|0.00%|20,399|49.02|0.136|Duration -300.0s below floor|
 |chronology|Gemini|—|—|—|—|—|Pending|
-|zip|rule|96.4%|0.20%|60,461|16.54|0.046|Borough differs from ZIP prefix mapping|
-|zip|stat|94.8%|0.20%|77,161|12.96|0.036|Unseen borough for incident_zip over 34 examples|
-|zip|hybrid|99.6%|0.20%|20,116|49.71|0.138|Unseen borough for incident_zip over 34 examples|
+|zip|rule|96.4%|0.20%|58,713|17.03|0.047|Borough differs from ZIP prefix mapping|
+|zip|stat|94.8%|0.20%|76,529|13.07|0.036|Unseen borough for incident_zip over 34 examples|
+|zip|hybrid|99.6%|0.20%|20,104|49.74|0.138|Unseen borough for incident_zip over 34 examples|
 |zip|Gemini|—|—|—|—|—|Pending|
-|category|rule|39.6%|1.92%|59,754|16.74|0.046|Descriptor outside curated set|
-|category|stat|88.0%|1.52%|72,643|13.77|0.038|Unseen descriptor for complaint_type over 741 examples|
-|category|hybrid|100.0%|1.68%|19,814|50.47|0.140|Descriptor seen 145 times, only under other categories|
+|category|rule|39.6%|1.92%|59,691|16.75|0.047|Descriptor outside curated set|
+|category|stat|88.0%|1.52%|75,871|13.18|0.037|Unseen descriptor for complaint_type over 741 examples|
+|category|hybrid|100.0%|1.68%|20,075|49.81|0.138|Descriptor seen 145 times, only under other categories|
 |category|Gemini|—|—|—|—|—|Pending|
-|resolution|rule|70.0%|0.00%|60,594|16.50|0.046|Active status with completion language|
-|resolution|stat|100.0%|0.00%|79,482|12.58|0.035|Unseen status in reference population|
-|resolution|hybrid|100.0%|0.00%|20,892|47.87|0.133|Active status with completion language|
+|resolution|rule|70.0%|0.00%|59,974|16.67|0.046|Active status with completion language|
+|resolution|stat|100.0%|0.00%|79,354|12.60|0.035|Unseen status in reference population|
+|resolution|hybrid|100.0%|0.00%|21,303|46.94|0.130|Active status with completion language|
 |resolution|Gemini|—|—|—|—|—|Pending|
-|pii|rule|80.0%|0.00%|59,255|16.88|0.047|Possible contact details, value suppressed|
-|pii|stat|100.0%|2.08%|76,450|13.08|0.036|Unseen token, review locally|
-|pii|hybrid|100.0%|0.08%|19,696|50.77|0.141|Possible contact details, value suppressed|
+|pii|rule|80.0%|0.00%|58,438|17.11|0.048|Possible contact details, value suppressed|
+|pii|stat|100.0%|2.08%|75,911|13.17|0.037|Unseen token, review locally|
+|pii|hybrid|100.0%|0.08%|20,044|49.89|0.139|Possible contact details, value suppressed|
 |pii|Gemini|—|—|—|—|—|Pending|
 
 Equal-weight mean hybrid recall across the eleven row-level patterns was 99.96%. On unchanged batches, 1.96% of rows received at least one alert. See the sensitivity table below before interpreting the fixed examples.
 
 ## Hybrid and capacity plan
 
-Across 25 fault batches interleaved with 25 controls, 520/520 injected rows triggered the intended alert. 610/5,000 rows had any alert, including 49/2,500 controls. Whole-column loss contributes 300 changed rows. Throughput was 19,750 rows/s on AMD64, Python 3.11.9.
+Across 25 fault batches interleaved with 25 controls, 520/520 injected rows triggered the intended alert. 610/5,000 rows had any alert, including 49/2,500 controls. Whole-column loss contributes 300 changed rows. Throughput was 19,700 rows/s on AMD64, Python 3.11.9.
 
-At that rate, 50 million rows take 42.2 worker-minutes, or 0.703 worker-hours/day plus ingestion, storage and retries. At an illustrative ₹10/worker-hour that is ₹7.03/day for checks. API cost remains ₹0. Average demand is 579 rows/s. This is a linear projection from memory, not a load test.
+At that rate, 50 million rows take 42.3 worker-minutes, or 0.705 worker-hours/day plus ingestion, storage and retries. At an illustrative ₹10/worker-hour that is ₹7.05/day for checks. API cost remains ₹0. Average demand is 579 rows/s. This is a linear projection from memory, not a load test.
 
 Partition by tenant and schema version. Validate required fields before casting. Quarantine broken schemas and impossible dates, suppress PII before logging, and consolidate null spikes into one agency incident. Keep a rolling request-key index across partitions for duplicates. Version ZIP mappings per customer and retrain pair frequencies only on accepted data.
 
