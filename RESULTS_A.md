@@ -6,10 +6,10 @@ A separate seeded differential test checks 5,000 mixed salary profiles against t
 
 |Engine|FY start|Exact pairs|Official pairs|10 runs, distinct outputs|Median / p95 µs|API ₹/1k|Clause trace|
 |---|---|---|---|---|---|---|---|
-|Hand|2024|309/309|30/30|1|32.9 / 80.3|0|Yes|
-|Hand|2025|309/309|30/30|1|31.8 / 85.3|0|Yes|
-|Compiled|2024|309/309|30/30|1|32.1 / 79.2|0|Yes|
-|Compiled|2025|309/309|30/30|1|31.9 / 84.4|0|Yes|
+|Hand|2024|309/309|30/30|1|47.6 / 111.1|0|Yes|
+|Hand|2025|309/309|30/30|1|74.1 / 219.4|0|Yes|
+|Compiled|2024|309/309|30/30|1|68.4 / 196.4|0|Yes|
+|Compiled|2025|309/309|30/30|1|59.3 / 160.7|0|Yes|
 
 **Gemini at query time** (gemini-3.5-flash-lite). Pending. Repeats 0/10, distinct valid pairs 0, invalid 0. API cost is zero only within free quota. A generated explanation is unverified. Pending calls have no measured accuracy, latency or cost.
 
@@ -19,7 +19,7 @@ Both local policies repeated FY 2024 and FY 2025 separately at gross ₹1,325,00
 
 ## Budget change drill
 
-- Gemini prompt schedule selection and validation for both years took 20.3 µs locally. The request-time results above list observed silent errors separately. No model call is included in this timing.
+- Gemini prompt schedule selection and validation for both years took 26.8 µs locally. The request-time results above list observed silent errors separately. No model call is included in this timing.
 - Query model uses the FY field and versioned text in brief.txt. No human migration time was recorded for any path. The timings above measure activation and tests only. A stale rebate or slab still produces plausible answers. For a salary of ₹1,275,000 the new regime should reach zero in FY 2025.
 
 ### Activation and rollback
@@ -28,8 +28,8 @@ Start with only FY 2024 installed. Compare an accidental fallback against a miss
 
 |Path|Stale silent errors|Missing schedule blocked|Install µs|Two-year replay ms|Passed after change|
 |---|---:|---:|---:|---:|---:|
-|Hand|226|309|48.1|24.61|618/618|
-|Compiled|226|309|358.9|25.77|618/618|
+|Hand|226|309|112.5|31.99|618/618|
+|Compiled|226|309|358.3|32.88|618/618|
 
 The hand path copies the approved table. The compiled path reloads JSON from disk. Both validate the replacement before activation and preserve the old schedule. Rolling back restored all FY 2024 cases. The install timings exclude policy authoring and model generation.
 
@@ -53,9 +53,9 @@ Each row changes just one FY 2025 field in the explicit policy. The interpreter 
 
 |Injected policy error|Silent errors|Example gross ₹|Expected new ₹|Returned new ₹|Repair + replay ms|
 |---|---:|---:|---:|---:|---:|
-|Prior-year slab schedule|178/309|1,850,000|161,200|231,400|12.10|
-|Prior-year rebate|51/309|1,050,000|0|39,000|12.13|
-|Wrong standard deduction|184/309|1,850,000|161,200|166,400|12.22|
+|Prior-year slab schedule|178/309|1,850,000|161,200|231,400|15.08|
+|Prior-year rebate|51/309|1,050,000|0|39,000|30.79|
+|Wrong standard deduction|184/309|1,850,000|161,200|166,400|29.50|
 
 ## Design for 100,000 users
 

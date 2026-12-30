@@ -1,6 +1,6 @@
 # Fire AI assignment audit
 
-Offline regression suite passed 43 tests. The command is `python run.py`. Live evidence is reported only when a matching response exists for gemini-3.5-flash-lite.
+Offline regression suite passed 45 tests. The command is `python run.py`. Live evidence is reported only when a matching response exists for gemini-3.5-flash-lite.
 
 |PDF item|Status|Evidence and limits|
 |---|---|---|

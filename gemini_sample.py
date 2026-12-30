@@ -1,9 +1,11 @@
-"""Interactive, optional sample. No key written to disk."""
+"""Interactive, optional sample. Optional Windows encryption outside the repository."""
 
 import os
 import subprocess
 import sys
 from getpass import getpass
+
+from local_key import load_key, save_key
 
 if __name__ == "__main__":
     print(
@@ -16,7 +18,18 @@ if __name__ == "__main__":
         sys.exit()
     env = os.environ.copy()
     if not env.get("GEMINI_API_KEY"):
+        env["GEMINI_API_KEY"] = load_key()
+    if not env["GEMINI_API_KEY"]:
         env["GEMINI_API_KEY"] = getpass("Gemini key (input hidden): ").strip()
+        if (
+            env["GEMINI_API_KEY"]
+            and os.name == "nt"
+            and input(
+                "Type SAVE to encrypt for this Windows user, or Enter for this session only: "
+            ).strip()
+            == "SAVE"
+        ):
+            save_key(env["GEMINI_API_KEY"])
     if not env["GEMINI_API_KEY"]:
         sys.exit("No key entered. Nothing sent.")
     model = input("Free-tier model ID, or Enter for configured default: ").strip()

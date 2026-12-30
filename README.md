@@ -57,6 +57,16 @@ The benchmark compares fixed injections with additional tests at 1%, 5% and 20% 
 
 ## Live Gemini evaluation
 
+### Windows quick start
+
+1. Open [AI Studio API keys](https://aistudio.google.com/api-keys) and create a dedicated key for an unbilled free-tier project.
+2. Double-click **Gemini_sample.cmd** and type **RUN**. Paste the key at the hidden prompt and press Enter. Type **SAVE** for Windows user encryption or press Enter for one session. Accept the default model with Enter.
+3. Check RESULTS_A.md and RESULTS_B.md for coverage. Run the same launcher again to resume after a quota limit.
+
+The launcher checks GEMINI_API_KEY first, then the Windows DPAPI file at `%LOCALAPPDATA%\FireAI-Yash\gemini.dpapi`. Delete that file to forget the local key. Revoke the key in AI Studio to invalidate it. Other programs running as your Windows user can also decrypt this file. The direct Python commands below use the environment variable only.
+
+### Command line
+
 See the current results files for actual Gemini coverage. The project contains a real REST adapter, an optional policy compiler and replay logic. Use a free-tier project with billing disabled. The default model is gemini-3.5-flash-lite. See [Google AI Studio pricing](https://aistudio.google.com/docs/pricing#gemini-3.5-flash-lite) before use. Set GEMINI_API_KEY in your environment outside the repository and GEMINI_MODEL to an available free-tier model if needed. Never commit a key. Only opt in if sending the synthetic tax cases and projected public NYC data to Gemini is acceptable.
 
 ```powershell
