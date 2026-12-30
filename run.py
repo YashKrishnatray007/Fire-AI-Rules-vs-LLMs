@@ -88,6 +88,8 @@ def tax_report(model, online):
         "",
         "Both local policies repeated FY 2024 and FY 2025 separately at gross ₹1,325,000, age 35, with no extra claims. The count is based on the complete trace. An exact tie means either regime costs the same. Local API charges exclude one-time authoring and compute.",
         "",
+        "See [live experiments](GEMINI_LIVE.md) for the separate grouped evaluation across both years, per-request timing and error examples.",
+        "",
         "## Budget change drill",
         "",
         *changes,
@@ -156,6 +158,8 @@ def quality_report(model, online, counts, raw, trained, batches, matrix):
         "",
         "## Detection evidence",
         "",
+        "The [live experiments](GEMINI_LIVE.md) compare the initial implicit row positions with explicit zero-based row IDs. The table below uses the indexed prompt.",
+        "",
         "January–June first-day records train the baseline. July–December first-day rows were used for development. Final scoring uses 25 shuffled batches of 100 complete closed records from July–December mid-month windows. Early-hour sampling and complete-case filtering limit generalization. These are presumed clean. Rare valid cases can trigger alerts.",
         "",
         "Recall is the share of changed rows flagged for the right issue. False alarms use untouched batches and count flagged rows. Inject 10% per batch, except schema affects all rows. Throughput includes every check in the family on that fault workload, excluding I/O, injection and training. CPU cost is elapsed worker-seconds per million at measured speed. The rupee column applies an illustrative ₹10/hour to elapsed worker time, including network waits if live. Local API spend is zero.",
@@ -214,7 +218,13 @@ def quality_report(model, online, counts, raw, trained, batches, matrix):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--live", choices=["sample", "full", "b"], default="offline")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument(
+        "--snapshot",
+        action="store_true",
+        help="Replay only the published Gemini sample, without network access.",
+    )
+    mode.add_argument("--live", choices=["sample", "full", "b"], default="offline")
     args = parser.parse_args()
     import unittest
 
@@ -224,6 +234,12 @@ if __name__ == "__main__":
     test_count = suite.countTestCases()
     if not unittest.TextTestRunner().run(suite).wasSuccessful():
         raise SystemExit(1)
+    if args.snapshot:
+        import gemini
+
+        gemini.SNAPSHOT = json.loads(
+            Path("GEMINI_SAMPLE.json").read_text(encoding="utf8")
+        )
     info = data()
     from urllib.error import URLError
 

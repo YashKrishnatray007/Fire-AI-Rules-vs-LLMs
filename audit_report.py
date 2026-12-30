@@ -42,12 +42,12 @@ def audit_report(test_count, cases, official, model, coverage, b):
         (
             "A4 · Accuracy, latency, cost, repeats and trace",
             a_status,
-            f"Local measurements in RESULTS_A.md. Gemini scored {coverage['cases']}/{len(cases)} profiles with {coverage['repeats']}/10 repeat responses. The sample alone cannot establish full-suite accuracy.",
+            f"Local measurements in RESULTS_A.md. Gemini scored {coverage['cases']}/{len(cases)} profiles with {coverage['repeats']}/10 repeat responses. See GEMINI_LIVE.md for the separate 618-case grouped trial. Grouped results do not establish single-request accuracy.",
         ),
         (
             "A5 · Law change",
             "Partial",
-            "Both local paths passed activation, two-year replay and rollback. The report measures stale errors, blocked requests and prompt selection. Original human implementation time was not recorded. A model migration outcome requires real replies for both years.",
+            "Both local paths passed activation, two-year replay and rollback. The report measures stale errors, blocked requests and prompt selection. Original human implementation time was not recorded. See GEMINI_LIVE.md for the matched two-year Gemini example.",
         ),
         (
             "A6 · Design",
@@ -93,7 +93,7 @@ def audit_report(test_count, cases, official, model, coverage, b):
     lines = [
         "# Fire AI assignment audit",
         "",
-        f"Offline regression suite passed {test_count} tests. The command is `python run.py`. Live evidence is reported only when a matching response exists for {model}.",
+        f"Offline regression suite passed {test_count} tests. Run `python run.py --snapshot` for the published sample or `python run.py` for the local cache. Live evidence is reported only when a matching response exists for {model}.",
         "",
         "|PDF item|Status|Evidence and limits|",
         "|---|---|---|",

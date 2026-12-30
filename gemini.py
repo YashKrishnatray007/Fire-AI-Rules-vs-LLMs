@@ -6,12 +6,14 @@ import os
 import re
 import time
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 from project_b.quality import KINDS
 
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 CACHE = Path("evidence")
+SNAPSHOT = None
 
 
 def ask(prompt, tag, live):
@@ -20,6 +22,8 @@ def ask(prompt, tag, live):
     path = CACHE / (
         hashlib.sha256((MODEL + tag + prompt).encode()).hexdigest() + ".json"
     )
+    if SNAPSHOT is not None and not live:
+        return SNAPSHOT.get(path.stem)
     if tag != "cli" and path.exists():
         return json.loads(path.read_text())
     if not live:
@@ -39,8 +43,15 @@ def ask(prompt, tag, live):
     )
     time.sleep(float(os.getenv("GEMINI_INTERVAL", "15")))
     start = time.perf_counter()
-    with urlopen(req, timeout=120) as response:
-        raw = json.load(response)
+    for attempt in range(4):
+        try:
+            with urlopen(req, timeout=120) as response:
+                raw = json.load(response)
+            break
+        except HTTPError as exc:
+            if exc.code not in (500, 502, 503, 504) or attempt == 3:
+                raise
+            time.sleep(10 * 2**attempt)
     elapsed = time.perf_counter() - start
     try:
         answer = json.loads(raw["candidates"][0]["content"]["parts"][-1]["text"])
@@ -50,6 +61,7 @@ def ask(prompt, tag, live):
         model=MODEL,
         tag=tag,
         seconds=elapsed,
+        retries=attempt,
         usage=raw.get("usageMetadata"),
         answer=answer,
     )

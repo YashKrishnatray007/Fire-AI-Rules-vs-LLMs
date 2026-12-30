@@ -6,7 +6,7 @@
 |Tax and recommendation|Rule|618 exact pairs and 60 official pairs. No runtime model cost.|
 |Budget preparation|Hybrid|Compiled schedule tied hand accuracy. Keep human approval before deployment.|
 |Explanation|Rule|Both engines emit clause amounts, with a single distinct trace in ten runs.|
-|Query-time model|LLM (experiment)|Scored 0/618 tax inputs and 0/12 quality comparisons. No automatic production routing.|
+|Query-time model|LLM (experiment)|Scored 2/618 tax inputs and 12/12 quality comparisons. No automatic production routing.|
 |schema|Rule|Recall / false alarm 100.0% / 0.00%. Rule 100.0% / 0.00%, statistics 100.0% / 0.00%.|
 |type|Rule|Recall / false alarm 100.0% / 0.00%. Rule 100.0% / 0.00%, statistics 100.0% / 0.00%.|
 |date|Rule|Recall / false alarm 100.0% / 0.00%. Rule 100.0% / 0.00%, statistics 100.0% / 0.00%.|

@@ -2,7 +2,11 @@
 
 Two Python projects with a local demo and a reproducible offline benchmark. Python 3.10+ with the standard library is enough. The bundled reports were produced on Windows with Python 3.11.
 
-[PDF requirement audit](ASSIGNMENT_AUDIT.md) · [Salary results](RESULTS_A.md) · [Data quality results](RESULTS_B.md) · [Decision matrix](DECISION_MATRIX.md)
+[Live Gemini results](GEMINI_LIVE.md) · [PDF requirement audit](ASSIGNMENT_AUDIT.md) · [Salary results](RESULTS_A.md) · [Data quality results](RESULTS_B.md) · [Decision matrix](DECISION_MATRIX.md)
+
+## Live findings
+
+Both local policies matched all 618 fixtures. Gemini returned both tax amounts exactly for 83 of 618 grouped inputs. A separate single-profile test returned six distinct pairs in ten requests. On the 12 data quality checks, Gemini averaged 60.8% recall in the indexed sample. See [experiment design and limitations](GEMINI_LIVE.md) before comparing results.
 
 ## First three minutes
 
@@ -17,10 +21,13 @@ Run `python -B -m unittest test_budget -v` for six focused checks. The [Budget d
 ## Run from the repository root
 
 ```powershell
-python run.py
+python -B run.py --snapshot
+python -B live_report.py
 ```
 
-This runs the regression tests, checks the salary fixtures and 50 language examples, scores all 12 fault families and regenerates [A](RESULTS_A.md), [B](RESULTS_B.md) and the [decision matrix](DECISION_MATRIX.md). Timings vary by machine and CPU load. Keep assertions enabled. No downloads, keys or package installs are needed for this command.
+The first command replays the 17 sanitized Gemini sample responses by model, tag and prompt hash. The second checks the 618 grouped outcomes against the fixtures and rebuilds the live report. Running `python run.py` without the snapshot flag uses only your own local cache and can overwrite the sample metrics with pending entries on a fresh checkout.
+
+The runner executes the regression tests, checks the salary fixtures and 50 language examples, scores all 12 fault families and regenerates [A](RESULTS_A.md), [B](RESULTS_B.md) and the [decision matrix](DECISION_MATRIX.md). Timings vary by machine and CPU load. Keep assertions enabled. No downloads, keys or package installs are needed for this command.
 
 **Interactive demo** — double-click Start_demo.cmd on Windows or run `python demo.py`. Use the URL printed in the console. The default is http://127.0.0.1:8765 and the server selects another port if busy. Stop with Ctrl+C. Try switching the year, deleting the age, or comparing complaint mismatches and duplicates. The demo uses local engines only.
 
@@ -63,7 +70,11 @@ The benchmark compares fixed injections with additional tests at 1%, 5% and 20% 
 2. Double-click **Gemini_sample.cmd** and type **RUN**. Paste the key at the hidden prompt and press Enter. Type **SAVE** for Windows user encryption or press Enter for one session. Accept the default model with Enter.
 3. Check RESULTS_A.md and RESULTS_B.md for coverage. Run the same launcher again to resume after a quota limit.
 
-The launcher checks GEMINI_API_KEY first, then the Windows DPAPI file at `%LOCALAPPDATA%\FireAI-Yash\gemini.dpapi`. Delete that file to forget the local key. Revoke the key in AI Studio to invalidate it. Other programs running as your Windows user can also decrypt this file. The direct Python commands below use the environment variable only.
+The launcher checks GEMINI_API_KEY first, then the Windows DPAPI file at `%LOCALAPPDATA%\FireAI-Yash\gemini.dpapi`. Delete that file to forget the local key. Revoke the key in AI Studio to invalidate it. Other programs running as your Windows user can also decrypt this file. The run.py and gemini.py command-line entry points read the key from the environment only.
+
+### Grouped coverage
+
+Use `python -B gemini_batch.py --live` for a new grouped tax run with a free-tier key. It reads GEMINI_API_KEY or the saved Windows credential. Up to 32 grouped calls plus any transient retries send synthetic cases only. It writes GEMINI_BATCH.csv. Use a separate checkout to keep the submitted evidence intact. The grouped trial requests totals only and is scored separately from single-user requests.
 
 ### Command line
 

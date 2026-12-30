@@ -1,0 +1,428 @@
+{
+  "aa9b76edb29a27e7607430ae497b499bd841298e352b0d6f78ad9b9f1e7a6503": {
+    "tag": "case0",
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 4.0877254999995785,
+    "answer": {
+      "old": 192400,
+      "new": 85800,
+      "breakdown": true
+    },
+    "tokens": 936,
+    "retries": 0
+  },
+  "ef87fcfc8f925e8333c9f0076f1bfa1489786f6a0914595bbb04da4834b6b2f2": {
+    "tag": "case1",
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 1.5219443999994837,
+    "answer": {
+      "old": 197600,
+      "new": 85800,
+      "breakdown": true
+    },
+    "tokens": 918,
+    "retries": 0
+  },
+  "39605811508d2465e4fddb00fb10d61b1d16f47ae7bf3b3f9a2296f8b6c65c1f": {
+    "tag": "clean",
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 1.9501416000002791,
+    "answer": {
+      "0": {
+        "schema": [],
+        "type": [],
+        "date": [],
+        "swap": [],
+        "exact": [],
+        "near": [],
+        "nulls": [],
+        "chronology": [],
+        "zip": [],
+        "category": [],
+        "resolution": [],
+        "pii": [],
+        "reasons": false
+      }
+    },
+    "tokens": 4434,
+    "retries": 0
+  },
+  "92a952c8c90cf57b76e392199ac7cc03f3a1946760ab186807a62a0aa5d2eb23": {
+    "tag": "group0",
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 1.8246337000000494,
+    "answer": {
+      "0": {
+        "schema": [
+          0
+        ],
+        "type": [],
+        "date": [],
+        "swap": [],
+        "exact": [],
+        "near": [],
+        "nulls": [],
+        "chronology": [],
+        "zip": [],
+        "category": [],
+        "resolution": [],
+        "pii": [],
+        "reasons": true
+      },
+      "1": {
+        "schema": [],
+        "type": [
+          2,
+          4,
+          8
+        ],
+        "date": [],
+        "swap": [],
+        "exact": [],
+        "near": [],
+        "nulls": [],
+        "chronology": [],
+        "zip": [],
+        "category": [],
+        "resolution": [],
+        "pii": [],
+        "reasons": true
+      },
+      "2": {
+        "schema": [],
+        "type": [],
+        "date": [
+          16,
+          17,
+          18
+        ],
+        "swap": [],
+        "exact": [],
+        "near": [],
+        "nulls": [],
+        "chronology": [],
+        "zip": [],
+        "category": [],
+        "resolution": [],
+        "pii": [],
+        "reasons": true
+      }
+    },
+    "tokens": 12837,
+    "retries": 0
+  },
+  "b6af6b0923914ae76c5c4029a12bf4df82b154653e4782fd21ff511b6aae3012": {
+    "tag": "group3",
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 1.8342182999986107,
+    "answer": {
+      "0": {
+        "schema": [],
+        "type": [],
+        "date": [],
+        "swap": [
+          4,
+          7,
+          17,
+          18
+        ],
+        "exact": [],
+        "near": [],
+        "nulls": [],
+        "chronology": [],
+        "zip": [],
+        "category": [],
+        "resolution": [],
+        "pii": [],
+        "reasons": true
+      },
+      "1": {
+        "schema": [],
+        "type": [],
+        "date": [],
+        "swap": [],
+        "exact": [
+          11,
+          13,
+          14,
+          15
+        ],
+        "near": [],
+        "nulls": [],
+        "chronology": [],
+        "zip": [],
+        "category": [],
+        "resolution": [],
+        "pii": [],
+        "reasons": true
+      },
+      "2": {
+        "schema": [],
+        "type": [],
+        "date": [],
+        "swap": [],
+        "exact": [],
+        "near": [
+          14,
+          15,
+          16,
+          19
+        ],
+        "nulls": [],
+        "chronology": [],
+        "zip": [],
+        "category": [],
+        "resolution": [],
+        "pii": [],
+        "reasons": true
+      }
+    },
+    "tokens": 13198,
+    "retries": 0
+  },
+  "298f2bee39367b3961bb9630783246c9d4772923c607a3c42a6948420c1acd48": {
+    "tag": "group6",
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 13.098473300000478,
+    "answer": {
+      "0": {
+        "schema": [],
+        "type": [],
+        "date": [],
+        "swap": [],
+        "exact": [],
+        "near": [],
+        "nulls": [],
+        "chronology": [],
+        "zip": [],
+        "category": [],
+        "resolution": [],
+        "pii": [],
+        "reasons": true
+      },
+      "1": {
+        "schema": [],
+        "type": [],
+        "date": [],
+        "swap": [],
+        "exact": [],
+        "near": [],
+        "nulls": [],
+        "chronology": [
+          1,
+          4,
+          12
+        ],
+        "zip": [
+          4,
+          11
+        ],
+        "category": [],
+        "resolution": [],
+        "pii": [],
+        "reasons": true
+      },
+      "2": {
+        "schema": [],
+        "type": [],
+        "date": [],
+        "swap": [],
+        "exact": [],
+        "near": [],
+        "nulls": [],
+        "chronology": [],
+        "zip": [
+          4,
+          7,
+          11,
+          12
+        ],
+        "category": [],
+        "resolution": [],
+        "pii": [],
+        "reasons": true
+      }
+    },
+    "tokens": 13600,
+    "retries": 0
+  },
+  "6d141f693fd2851fca88069a2ef80f703d5777d13b9a0f194521a706f907db0f": {
+    "tag": "group9",
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 19.263223500000095,
+    "answer": {
+      "0": {
+        "schema": [],
+        "type": [],
+        "date": [],
+        "swap": [],
+        "exact": [],
+        "near": [],
+        "nulls": [],
+        "chronology": [],
+        "zip": [],
+        "category": [],
+        "resolution": [],
+        "pii": [],
+        "reasons": true
+      },
+      "1": {
+        "schema": [],
+        "type": [],
+        "date": [],
+        "swap": [],
+        "exact": [],
+        "near": [],
+        "nulls": [],
+        "chronology": [],
+        "zip": [],
+        "category": [],
+        "resolution": [],
+        "pii": [],
+        "reasons": true
+      },
+      "2": {
+        "schema": [],
+        "type": [],
+        "date": [],
+        "swap": [],
+        "exact": [],
+        "near": [],
+        "nulls": [],
+        "chronology": [],
+        "zip": [],
+        "category": [],
+        "resolution": [],
+        "pii": [
+          14,
+          17,
+          18,
+          19
+        ],
+        "reasons": true
+      }
+    },
+    "tokens": 13427,
+    "retries": 1
+  },
+  "ea2b490647141c1bdd8d9f3425e63067a6b7a81c44be8a8232f8bdd007438af8": {
+    "tag": "repeat0",
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 1.6152705000004062,
+    "answer": {
+      "old": 203130,
+      "new": 104000,
+      "breakdown": true
+    },
+    "tokens": 892,
+    "retries": 0
+  },
+  "f6f5285cea3b9c61cdf1d8cd2c1ee1fef2d79a9c6efbd833a7d024bb3d9e1467": {
+    "tag": "repeat1",
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 1.642733999999109,
+    "answer": {
+      "old": 205920,
+      "new": 104000,
+      "breakdown": true
+    },
+    "tokens": 900,
+    "retries": 0
+  },
+  "82073d82914261005792acb77fc5bfc1bb96ec82e1430c7eed239e78c73b39ce": {
+    "tag": "repeat2",
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 15.457806799999162,
+    "answer": {
+      "old": 20800,
+      "new": 18200,
+      "breakdown": true
+    },
+    "tokens": 849,
+    "retries": 1
+  },
+  "f1a377dcb69645c596d36b2586d9b4590e09547864d884f07389dfc7ce592a12": {
+    "tag": "repeat3",
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 2.4896320999996533,
+    "answer": {
+      "old": 203130,
+      "new": 109200,
+      "breakdown": true
+    },
+    "tokens": 904,
+    "retries": 0
+  },
+  "b9514fbbdfb8547112af95cb392a2cc998342676d05ff80d35d7234691d62ebe": {
+    "tag": "repeat4",
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 7.159222800000862,
+    "answer": {
+      "old": 210600,
+      "new": 104000,
+      "breakdown": true
+    },
+    "tokens": 891,
+    "retries": 0
+  },
+  "946bc3cb3a37b33b42538c145a7ef8b131962ad18d54f100f97466678d972d19": {
+    "tag": "repeat5",
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 1.6707527999988088,
+    "answer": {
+      "old": 210600,
+      "new": 104000,
+      "breakdown": true
+    },
+    "tokens": 891,
+    "retries": 0
+  },
+  "d5b36a090005135a6c5112c1fb74d52664154815fdf7a0ce0f616296c95feda2": {
+    "tag": "repeat6",
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 5.040218899999672,
+    "answer": {
+      "old": 210600,
+      "new": 104000,
+      "breakdown": true
+    },
+    "tokens": 891,
+    "retries": 0
+  },
+  "76684b29b65966d705bcd3b662cab0b8dc67d1c46ca0a6e3e40876d240b1ab4b": {
+    "tag": "repeat7",
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 13.026465099999768,
+    "answer": {
+      "old": 21060,
+      "new": 10400,
+      "breakdown": true
+    },
+    "tokens": 879,
+    "retries": 1
+  },
+  "4193168339ff1b5a368ed03b8a423a92f32c313d544c93cfaacb323aa5f3f866": {
+    "tag": "repeat8",
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 12.62046079999891,
+    "answer": {
+      "old": 210600,
+      "new": 104000,
+      "breakdown": true
+    },
+    "tokens": 873,
+    "retries": 1
+  },
+  "af5e14959220e22ef003c7e430036bfc816b6321559915f709a9020d7260d248": {
+    "tag": "repeat9",
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 2.8159912999999506,
+    "answer": {
+      "old": 210600,
+      "new": 104000,
+      "breakdown": true
+    },
+    "tokens": 906,
+    "retries": 0
+  }
+}
