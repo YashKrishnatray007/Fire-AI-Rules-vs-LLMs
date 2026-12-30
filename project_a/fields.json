@@ -1,0 +1,100 @@
+[
+  {
+    "salary": 900000,
+    "age": 29
+  },
+  {
+    "salary": 1200000,
+    "age": 32
+  },
+  {
+    "salary": 850000,
+    "age": 40
+  },
+  {
+    "salary": 2500000,
+    "age": 58,
+    "c": 150000,
+    "nps": 50000
+  },
+  {
+    "salary": 1500000,
+    "age": 42,
+    "health": 25000,
+    "parents": 50000,
+    "senior": true
+  },
+  {
+    "salary": 1800000,
+    "age": 31,
+    "basic": 800000,
+    "hra": 300000,
+    "rent": 240000,
+    "metro": true
+  },
+  {
+    "salary": 700000,
+    "age": 60
+  },
+  {
+    "salary": 800000,
+    "age": 80
+  },
+  {
+    "salary": 1275000,
+    "age": 44
+  },
+  {
+    "salary": 500000,
+    "age": 26
+  },
+  {
+    "salary": 2200000,
+    "age": 50,
+    "interest": 200000
+  },
+  {
+    "salary": 3000000,
+    "age": 35,
+    "nps": 50000
+  },
+  {
+    "salary": 12000000,
+    "age": 39
+  },
+  {
+    "salary": 640000,
+    "age": 28
+  },
+  {
+    "salary": 1000000,
+    "age": 45,
+    "parents": 20000,
+    "senior": false
+  },
+  {
+    "salary": 1100000,
+    "age": 38,
+    "basic": 600000,
+    "hra": 200000,
+    "rent": 100000,
+    "metro": false
+  },
+  {
+    "salary": 925000,
+    "age": 26
+  },
+  {
+    "salary": 2000000,
+    "age": 57
+  },
+  {
+    "salary": 750000,
+    "age": 30
+  },
+  {
+    "salary": 1400000,
+    "age": 31,
+    "c": 150000
+  }
+]

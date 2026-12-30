@@ -1,0 +1,7072 @@
+[
+ {
+  "year": 2024,
+  "input": {
+   "salary": 49990,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 49995,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 49999,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50004,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50005,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50010,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 100000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 850000,
+   "age": 35
+  },
+  "expected": [
+   75400,
+   28600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 299990,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 299995,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 299999,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 300000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 300004,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 300005,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 300010,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 350000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1100000,
+   "age": 35
+  },
+  "expected": [
+   132600,
+   55900
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 349990,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 349995,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 349999,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 350004,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 350005,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 350010,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 400000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1150000,
+   "age": 35
+  },
+  "expected": [
+   148200,
+   63700
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 549990,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 549995,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 549999,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 550000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 550004,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 550005,
+   "age": 35
+  },
+  "expected": [
+   13000,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 550010,
+   "age": 35
+  },
+  "expected": [
+   13000,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 600000,
+   "age": 35
+  },
+  "expected": [
+   23400,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1350000,
+   "age": 35
+  },
+  "expected": [
+   210600,
+   98800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1049990,
+   "age": 35
+  },
+  "expected": [
+   117000,
+   49400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1049995,
+   "age": 35
+  },
+  "expected": [
+   117000,
+   49400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1049999,
+   "age": 35
+  },
+  "expected": [
+   117000,
+   49400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1050000,
+   "age": 35
+  },
+  "expected": [
+   117000,
+   49400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1050004,
+   "age": 35
+  },
+  "expected": [
+   117000,
+   49400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1050005,
+   "age": 35
+  },
+  "expected": [
+   117000,
+   49400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1050010,
+   "age": 35
+  },
+  "expected": [
+   117000,
+   49400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1850000,
+   "age": 35
+  },
+  "expected": [
+   366600,
+   231400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 5049990,
+   "age": 35
+  },
+  "expected": [
+   1365000,
+   1229800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 5049995,
+   "age": 35
+  },
+  "expected": [
+   1365000,
+   1229800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 5049999,
+   "age": 35
+  },
+  "expected": [
+   1365000,
+   1229800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 5050000,
+   "age": 35
+  },
+  "expected": [
+   1365000,
+   1229800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 5050004,
+   "age": 35
+  },
+  "expected": [
+   1365000,
+   1229800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 5050005,
+   "age": 35
+  },
+  "expected": [
+   1365010,
+   1229800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 5050010,
+   "age": 35
+  },
+  "expected": [
+   1365010,
+   1229800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 5100000,
+   "age": 35
+  },
+  "expected": [
+   1417000,
+   1263600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 5850000,
+   "age": 35
+  },
+  "expected": [
+   1776060,
+   1627340
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 10049990,
+   "age": 35
+  },
+  "expected": [
+   3217500,
+   3068780
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 10049995,
+   "age": 35
+  },
+  "expected": [
+   3217500,
+   3068780
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 10049999,
+   "age": 35
+  },
+  "expected": [
+   3217500,
+   3068780
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 10050000,
+   "age": 35
+  },
+  "expected": [
+   3217500,
+   3068780
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 10050004,
+   "age": 35
+  },
+  "expected": [
+   3217500,
+   3068780
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 10050005,
+   "age": 35
+  },
+  "expected": [
+   3217510,
+   3068780
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 10050010,
+   "age": 35
+  },
+  "expected": [
+   3217510,
+   3068780
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 10100000,
+   "age": 35
+  },
+  "expected": [
+   3269500,
+   3103360
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 10850000,
+   "age": 35
+  },
+  "expected": [
+   3650790,
+   3495310
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 20049990,
+   "age": 35
+  },
+  "expected": [
+   6951750,
+   6796270
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 20049995,
+   "age": 35
+  },
+  "expected": [
+   6951750,
+   6796270
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 20049999,
+   "age": 35
+  },
+  "expected": [
+   6951750,
+   6796270
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 20050000,
+   "age": 35
+  },
+  "expected": [
+   6951750,
+   6796270
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 20050004,
+   "age": 35
+  },
+  "expected": [
+   6951750,
+   6796270
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 20050005,
+   "age": 35
+  },
+  "expected": [
+   6951760,
+   6796270
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 20050010,
+   "age": 35
+  },
+  "expected": [
+   6951760,
+   6796270
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 20100000,
+   "age": 35
+  },
+  "expected": [
+   7003750,
+   6831240
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 20850000,
+   "age": 35
+  },
+  "expected": [
+   7783750,
+   7611240
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50049990,
+   "age": 35
+  },
+  "expected": [
+   19256250,
+   19087250
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50049995,
+   "age": 35
+  },
+  "expected": [
+   19256250,
+   19087250
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50049999,
+   "age": 35
+  },
+  "expected": [
+   19256250,
+   19087250
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50050000,
+   "age": 35
+  },
+  "expected": [
+   19256250,
+   19087250
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50050004,
+   "age": 35
+  },
+  "expected": [
+   19256250,
+   19087250
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50050005,
+   "age": 35
+  },
+  "expected": [
+   19256260,
+   19087250
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50050010,
+   "age": 35
+  },
+  "expected": [
+   19256260,
+   19087250
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50100000,
+   "age": 35
+  },
+  "expected": [
+   19308250,
+   19106750
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50850000,
+   "age": 35
+  },
+  "expected": [
+   20088250,
+   19399250
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 74990,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 74995,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 74999,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 75000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 75004,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 75005,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 75010,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 125000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 875000,
+   "age": 35
+  },
+  "expected": [
+   80600,
+   31200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 374990,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 374995,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 374999,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 375000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 375004,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 375005,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 375010,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 425000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1175000,
+   "age": 35
+  },
+  "expected": [
+   156000,
+   67600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 474990,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 474995,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 474999,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 475000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 475004,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 475005,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 475010,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 525000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1275000,
+   "age": 35
+  },
+  "expected": [
+   187200,
+   83200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 774990,
+   "age": 35
+  },
+  "expected": [
+   59800,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 774995,
+   "age": 35
+  },
+  "expected": [
+   59800,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 774999,
+   "age": 35
+  },
+  "expected": [
+   59800,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 775000,
+   "age": 35
+  },
+  "expected": [
+   59800,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 775004,
+   "age": 35
+  },
+  "expected": [
+   59800,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 775005,
+   "age": 35
+  },
+  "expected": [
+   59800,
+   10
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 775010,
+   "age": 35
+  },
+  "expected": [
+   59800,
+   10
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 825000,
+   "age": 35
+  },
+  "expected": [
+   70200,
+   26000
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1575000,
+   "age": 35
+  },
+  "expected": [
+   280800,
+   145600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 874990,
+   "age": 35
+  },
+  "expected": [
+   80600,
+   31200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 874995,
+   "age": 35
+  },
+  "expected": [
+   80600,
+   31200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 874999,
+   "age": 35
+  },
+  "expected": [
+   80600,
+   31200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 875004,
+   "age": 35
+  },
+  "expected": [
+   80600,
+   31200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 875005,
+   "age": 35
+  },
+  "expected": [
+   80600,
+   31200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 875010,
+   "age": 35
+  },
+  "expected": [
+   80600,
+   31200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 925000,
+   "age": 35
+  },
+  "expected": [
+   91000,
+   36400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1675000,
+   "age": 35
+  },
+  "expected": [
+   312000,
+   176800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1074990,
+   "age": 35
+  },
+  "expected": [
+   124800,
+   52000
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1074995,
+   "age": 35
+  },
+  "expected": [
+   124800,
+   52000
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1074999,
+   "age": 35
+  },
+  "expected": [
+   124800,
+   52000
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1075000,
+   "age": 35
+  },
+  "expected": [
+   124800,
+   52000
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1075004,
+   "age": 35
+  },
+  "expected": [
+   124800,
+   52000
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1075005,
+   "age": 35
+  },
+  "expected": [
+   124800,
+   52000
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1075010,
+   "age": 35
+  },
+  "expected": [
+   124800,
+   52000
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1125000,
+   "age": 35
+  },
+  "expected": [
+   140400,
+   59800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1875000,
+   "age": 35
+  },
+  "expected": [
+   374400,
+   239200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1274990,
+   "age": 35
+  },
+  "expected": [
+   187200,
+   83200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1274995,
+   "age": 35
+  },
+  "expected": [
+   187200,
+   83200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1274999,
+   "age": 35
+  },
+  "expected": [
+   187200,
+   83200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1275004,
+   "age": 35
+  },
+  "expected": [
+   187200,
+   83200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1275005,
+   "age": 35
+  },
+  "expected": [
+   187200,
+   83200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1275010,
+   "age": 35
+  },
+  "expected": [
+   187200,
+   83200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1325000,
+   "age": 35
+  },
+  "expected": [
+   202800,
+   93600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2075000,
+   "age": 35
+  },
+  "expected": [
+   436800,
+   301600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1574990,
+   "age": 35
+  },
+  "expected": [
+   280800,
+   145600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1574995,
+   "age": 35
+  },
+  "expected": [
+   280800,
+   145600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1574999,
+   "age": 35
+  },
+  "expected": [
+   280800,
+   145600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1575004,
+   "age": 35
+  },
+  "expected": [
+   280800,
+   145600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1575005,
+   "age": 35
+  },
+  "expected": [
+   280800,
+   145600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1575010,
+   "age": 35
+  },
+  "expected": [
+   280800,
+   145600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1625000,
+   "age": 35
+  },
+  "expected": [
+   296400,
+   161200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2375000,
+   "age": 35
+  },
+  "expected": [
+   530400,
+   395200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1674990,
+   "age": 35
+  },
+  "expected": [
+   312000,
+   176800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1674995,
+   "age": 35
+  },
+  "expected": [
+   312000,
+   176800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1674999,
+   "age": 35
+  },
+  "expected": [
+   312000,
+   176800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1675004,
+   "age": 35
+  },
+  "expected": [
+   312000,
+   176800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1675005,
+   "age": 35
+  },
+  "expected": [
+   312000,
+   176800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1675010,
+   "age": 35
+  },
+  "expected": [
+   312000,
+   176800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1725000,
+   "age": 35
+  },
+  "expected": [
+   327600,
+   192400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2475000,
+   "age": 35
+  },
+  "expected": [
+   561600,
+   426400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2074990,
+   "age": 35
+  },
+  "expected": [
+   436800,
+   301600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2074995,
+   "age": 35
+  },
+  "expected": [
+   436800,
+   301600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2074999,
+   "age": 35
+  },
+  "expected": [
+   436800,
+   301600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2075004,
+   "age": 35
+  },
+  "expected": [
+   436800,
+   301600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2075005,
+   "age": 35
+  },
+  "expected": [
+   436800,
+   301600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2075010,
+   "age": 35
+  },
+  "expected": [
+   436800,
+   301600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2125000,
+   "age": 35
+  },
+  "expected": [
+   452400,
+   317200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2875000,
+   "age": 35
+  },
+  "expected": [
+   686400,
+   551200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2474990,
+   "age": 35
+  },
+  "expected": [
+   561600,
+   426400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2474995,
+   "age": 35
+  },
+  "expected": [
+   561600,
+   426400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2474999,
+   "age": 35
+  },
+  "expected": [
+   561600,
+   426400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2475004,
+   "age": 35
+  },
+  "expected": [
+   561600,
+   426400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2475005,
+   "age": 35
+  },
+  "expected": [
+   561600,
+   426400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2475010,
+   "age": 35
+  },
+  "expected": [
+   561600,
+   426400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2525000,
+   "age": 35
+  },
+  "expected": [
+   577200,
+   442000
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 3275000,
+   "age": 35
+  },
+  "expected": [
+   811200,
+   676000
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 797210,
+   "age": 35
+  },
+  "expected": [
+   64420,
+   23100
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 797215,
+   "age": 35
+  },
+  "expected": [
+   64420,
+   23110
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 797219,
+   "age": 35
+  },
+  "expected": [
+   64420,
+   23110
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 797220,
+   "age": 35
+  },
+  "expected": [
+   64420,
+   23110
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 797224,
+   "age": 35
+  },
+  "expected": [
+   64420,
+   23110
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 797225,
+   "age": 35
+  },
+  "expected": [
+   64420,
+   23110
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 797230,
+   "age": 35
+  },
+  "expected": [
+   64420,
+   23110
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 847220,
+   "age": 35
+  },
+  "expected": [
+   74820,
+   28310
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1597220,
+   "age": 35
+  },
+  "expected": [
+   287730,
+   152530
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1345580,
+   "age": 35
+  },
+  "expected": [
+   209220,
+   97880
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1345585,
+   "age": 35
+  },
+  "expected": [
+   209220,
+   97880
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1345589,
+   "age": 35
+  },
+  "expected": [
+   209220,
+   97880
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1345590,
+   "age": 35
+  },
+  "expected": [
+   209220,
+   97880
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1345594,
+   "age": 35
+  },
+  "expected": [
+   209220,
+   97880
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1345595,
+   "age": 35
+  },
+  "expected": [
+   209230,
+   97880
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1345600,
+   "age": 35
+  },
+  "expected": [
+   209230,
+   97880
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 1395590,
+   "age": 35
+  },
+  "expected": [
+   224820,
+   108280
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 2145590,
+   "age": 35
+  },
+  "expected": [
+   458820,
+   323620
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 5074990,
+   "age": 35
+  },
+  "expected": [
+   1390990,
+   1237600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 5074995,
+   "age": 35
+  },
+  "expected": [
+   1391000,
+   1237600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 5074999,
+   "age": 35
+  },
+  "expected": [
+   1391000,
+   1237600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 5075000,
+   "age": 35
+  },
+  "expected": [
+   1391000,
+   1237600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 5075004,
+   "age": 35
+  },
+  "expected": [
+   1391000,
+   1237600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 5075005,
+   "age": 35
+  },
+  "expected": [
+   1391010,
+   1237610
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 5075010,
+   "age": 35
+  },
+  "expected": [
+   1391010,
+   1237610
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 5125000,
+   "age": 35
+  },
+  "expected": [
+   1443000,
+   1289600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 5875000,
+   "age": 35
+  },
+  "expected": [
+   1784640,
+   1635920
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 10074990,
+   "age": 35
+  },
+  "expected": [
+   3243490,
+   3077360
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 10074995,
+   "age": 35
+  },
+  "expected": [
+   3243500,
+   3077360
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 10074999,
+   "age": 35
+  },
+  "expected": [
+   3243500,
+   3077360
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 10075000,
+   "age": 35
+  },
+  "expected": [
+   3243500,
+   3077360
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 10075004,
+   "age": 35
+  },
+  "expected": [
+   3243500,
+   3077360
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 10075005,
+   "age": 35
+  },
+  "expected": [
+   3243510,
+   3077370
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 10075010,
+   "age": 35
+  },
+  "expected": [
+   3243510,
+   3077370
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 10125000,
+   "age": 35
+  },
+  "expected": [
+   3295500,
+   3129360
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 10875000,
+   "age": 35
+  },
+  "expected": [
+   3659760,
+   3504280
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 20074990,
+   "age": 35
+  },
+  "expected": [
+   6977740,
+   6805240
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 20074995,
+   "age": 35
+  },
+  "expected": [
+   6977750,
+   6805240
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 20074999,
+   "age": 35
+  },
+  "expected": [
+   6977750,
+   6805240
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 20075000,
+   "age": 35
+  },
+  "expected": [
+   6977750,
+   6805240
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 20075004,
+   "age": 35
+  },
+  "expected": [
+   6977750,
+   6805240
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 20075005,
+   "age": 35
+  },
+  "expected": [
+   6977760,
+   6805250
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 20075010,
+   "age": 35
+  },
+  "expected": [
+   6977760,
+   6805250
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 20125000,
+   "age": 35
+  },
+  "expected": [
+   7029750,
+   6857240
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 20875000,
+   "age": 35
+  },
+  "expected": [
+   7809750,
+   7637240
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50074990,
+   "age": 35
+  },
+  "expected": [
+   19282240,
+   19097000
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50074995,
+   "age": 35
+  },
+  "expected": [
+   19282250,
+   19097000
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50074999,
+   "age": 35
+  },
+  "expected": [
+   19282250,
+   19097000
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50075000,
+   "age": 35
+  },
+  "expected": [
+   19282250,
+   19097000
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50075004,
+   "age": 35
+  },
+  "expected": [
+   19282250,
+   19097000
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50075005,
+   "age": 35
+  },
+  "expected": [
+   19282260,
+   19097000
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50075010,
+   "age": 35
+  },
+  "expected": [
+   19282260,
+   19097000
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50125000,
+   "age": 35
+  },
+  "expected": [
+   19334250,
+   19116500
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "salary": 50875000,
+   "age": 35
+  },
+  "expected": [
+   20114250,
+   19409000
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 59,
+   "salary": 350000
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 59,
+   "salary": 550010
+  },
+  "expected": [
+   13000,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 59,
+   "salary": 1050000
+  },
+  "expected": [
+   117000,
+   49400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 59,
+   "salary": 3200000
+  },
+  "expected": [
+   787800,
+   652600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 60,
+   "salary": 350000
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 60,
+   "salary": 550010
+  },
+  "expected": [
+   10400,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 60,
+   "salary": 1050000
+  },
+  "expected": [
+   114400,
+   49400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 60,
+   "salary": 3200000
+  },
+  "expected": [
+   785200,
+   652600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 79,
+   "salary": 350000
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 79,
+   "salary": 550010
+  },
+  "expected": [
+   10400,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 79,
+   "salary": 1050000
+  },
+  "expected": [
+   114400,
+   49400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 79,
+   "salary": 3200000
+  },
+  "expected": [
+   785200,
+   652600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 80,
+   "salary": 350000
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 80,
+   "salary": 550010
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 80,
+   "salary": 1050000
+  },
+  "expected": [
+   104000,
+   49400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 80,
+   "salary": 3200000
+  },
+  "expected": [
+   774800,
+   652600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "c": 149900
+  },
+  "expected": [
+   460230,
+   371800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "c": 150000
+  },
+  "expected": [
+   460200,
+   371800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "c": 150100
+  },
+  "expected": [
+   460200,
+   371800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": true,
+   "nps": 49900
+  },
+  "expected": [
+   491430,
+   371800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": true,
+   "nps": 50000
+  },
+  "expected": [
+   491400,
+   371800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": true,
+   "nps": 50100
+  },
+  "expected": [
+   491400,
+   371800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "health": 24900
+  },
+  "expected": [
+   499230,
+   371800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "health": 25000
+  },
+  "expected": [
+   499200,
+   371800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "health": 25100
+  },
+  "expected": [
+   499200,
+   371800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "parents": 24900
+  },
+  "expected": [
+   499230,
+   371800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "parents": 25000
+  },
+  "expected": [
+   499200,
+   371800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "parents": 25100
+  },
+  "expected": [
+   499200,
+   371800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": true,
+   "parents": 49900
+  },
+  "expected": [
+   491430,
+   371800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": true,
+   "parents": 50000
+  },
+  "expected": [
+   491400,
+   371800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": true,
+   "parents": 50100
+  },
+  "expected": [
+   491400,
+   371800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "interest": 199900
+  },
+  "expected": [
+   444630,
+   371800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "interest": 200000
+  },
+  "expected": [
+   444600,
+   371800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "interest": 200100
+  },
+  "expected": [
+   444600,
+   371800
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 0,
+   "metro": true
+  },
+  "expected": [
+   413400,
+   278200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 60000,
+   "metro": true
+  },
+  "expected": [
+   413400,
+   278200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 60010,
+   "metro": true
+  },
+  "expected": [
+   413400,
+   278200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 200000,
+   "metro": true
+  },
+  "expected": [
+   369720,
+   278200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 400000,
+   "metro": true
+  },
+  "expected": [
+   319800,
+   278200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 0,
+   "metro": false
+  },
+  "expected": [
+   413400,
+   278200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 60000,
+   "metro": false
+  },
+  "expected": [
+   413400,
+   278200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 60010,
+   "metro": false
+  },
+  "expected": [
+   413400,
+   278200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 200000,
+   "metro": false
+  },
+  "expected": [
+   369720,
+   278200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 400000,
+   "metro": false
+  },
+  "expected": [
+   338520,
+   278200
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 60,
+   "salary": 549990
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 60,
+   "salary": 1950000,
+   "health": 49990
+  },
+  "expected": [
+   379600,
+   262600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 60,
+   "salary": 549995
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 60,
+   "salary": 1950000,
+   "health": 49995
+  },
+  "expected": [
+   379600,
+   262600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 60,
+   "salary": 550000
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 60,
+   "salary": 1950000,
+   "health": 50000
+  },
+  "expected": [
+   379600,
+   262600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 60,
+   "salary": 550004
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 60,
+   "salary": 1950000,
+   "health": 50004
+  },
+  "expected": [
+   379600,
+   262600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 60,
+   "salary": 550005
+  },
+  "expected": [
+   10400,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 60,
+   "salary": 1950000,
+   "health": 50005
+  },
+  "expected": [
+   379600,
+   262600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 60,
+   "salary": 1950000,
+   "health": 50010
+  },
+  "expected": [
+   379600,
+   262600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 80,
+   "salary": 549990
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 80,
+   "salary": 1950000,
+   "health": 49990
+  },
+  "expected": [
+   369200,
+   262600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 80,
+   "salary": 549995
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 80,
+   "salary": 1950000,
+   "health": 49995
+  },
+  "expected": [
+   369200,
+   262600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 80,
+   "salary": 550000
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 80,
+   "salary": 1950000,
+   "health": 50000
+  },
+  "expected": [
+   369200,
+   262600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 80,
+   "salary": 550004
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 80,
+   "salary": 1950000,
+   "health": 50004
+  },
+  "expected": [
+   369200,
+   262600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 80,
+   "salary": 550005
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 80,
+   "salary": 1950000,
+   "health": 50005
+  },
+  "expected": [
+   369200,
+   262600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 80,
+   "salary": 1950000,
+   "health": 50010
+  },
+  "expected": [
+   369200,
+   262600
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 239900,
+   "rent": 500000,
+   "metro": false
+  },
+  "expected": [
+   291750,
+   231400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 330000,
+   "rent": 299900,
+   "metro": false
+  },
+  "expected": [
+   291750,
+   231400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 240000,
+   "rent": 500000,
+   "metro": false
+  },
+  "expected": [
+   291720,
+   231400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 330000,
+   "rent": 300000,
+   "metro": false
+  },
+  "expected": [
+   291720,
+   231400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 240100,
+   "rent": 500000,
+   "metro": false
+  },
+  "expected": [
+   291720,
+   231400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 330000,
+   "rent": 300100,
+   "metro": false
+  },
+  "expected": [
+   291720,
+   231400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 299900,
+   "rent": 500000,
+   "metro": true
+  },
+  "expected": [
+   273030,
+   231400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 330000,
+   "rent": 359900,
+   "metro": true
+  },
+  "expected": [
+   273030,
+   231400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 300000,
+   "rent": 500000,
+   "metro": true
+  },
+  "expected": [
+   273000,
+   231400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 330000,
+   "rent": 360000,
+   "metro": true
+  },
+  "expected": [
+   273000,
+   231400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 300100,
+   "rent": 500000,
+   "metro": true
+  },
+  "expected": [
+   273000,
+   231400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 330000,
+   "rent": 360100,
+   "metro": true
+  },
+  "expected": [
+   273000,
+   231400
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 28,
+   "salary": 0
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 28,
+   "salary": 1
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 28,
+   "salary": 24999
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 28,
+   "salary": 49999
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2024,
+  "input": {
+   "age": 28,
+   "salary": 74999
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 49990,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 49995,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 49999,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50004,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50005,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50010,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 100000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 850000,
+   "age": 35
+  },
+  "expected": [
+   75400,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 299990,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 299995,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 299999,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 300000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 300004,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 300005,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 300010,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 350000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1100000,
+   "age": 35
+  },
+  "expected": [
+   132600,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 349990,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 349995,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 349999,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 350004,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 350005,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 350010,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 400000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1150000,
+   "age": 35
+  },
+  "expected": [
+   148200,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 549990,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 549995,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 549999,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 550000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 550004,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 550005,
+   "age": 35
+  },
+  "expected": [
+   13000,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 550010,
+   "age": 35
+  },
+  "expected": [
+   13000,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 600000,
+   "age": 35
+  },
+  "expected": [
+   23400,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1350000,
+   "age": 35
+  },
+  "expected": [
+   210600,
+   74100
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1049990,
+   "age": 35
+  },
+  "expected": [
+   117000,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1049995,
+   "age": 35
+  },
+  "expected": [
+   117000,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1049999,
+   "age": 35
+  },
+  "expected": [
+   117000,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1050000,
+   "age": 35
+  },
+  "expected": [
+   117000,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1050004,
+   "age": 35
+  },
+  "expected": [
+   117000,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1050005,
+   "age": 35
+  },
+  "expected": [
+   117000,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1050010,
+   "age": 35
+  },
+  "expected": [
+   117000,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1850000,
+   "age": 35
+  },
+  "expected": [
+   366600,
+   161200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 5049990,
+   "age": 35
+  },
+  "expected": [
+   1365000,
+   1115400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 5049995,
+   "age": 35
+  },
+  "expected": [
+   1365000,
+   1115400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 5049999,
+   "age": 35
+  },
+  "expected": [
+   1365000,
+   1115400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 5050000,
+   "age": 35
+  },
+  "expected": [
+   1365000,
+   1115400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 5050004,
+   "age": 35
+  },
+  "expected": [
+   1365000,
+   1115400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 5050005,
+   "age": 35
+  },
+  "expected": [
+   1365010,
+   1115400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 5050010,
+   "age": 35
+  },
+  "expected": [
+   1365010,
+   1115400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 5100000,
+   "age": 35
+  },
+  "expected": [
+   1417000,
+   1149200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 5850000,
+   "age": 35
+  },
+  "expected": [
+   1776060,
+   1501500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 10049990,
+   "age": 35
+  },
+  "expected": [
+   3217500,
+   2942940
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 10049995,
+   "age": 35
+  },
+  "expected": [
+   3217500,
+   2942940
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 10049999,
+   "age": 35
+  },
+  "expected": [
+   3217500,
+   2942940
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 10050000,
+   "age": 35
+  },
+  "expected": [
+   3217500,
+   2942940
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 10050004,
+   "age": 35
+  },
+  "expected": [
+   3217500,
+   2942940
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 10050005,
+   "age": 35
+  },
+  "expected": [
+   3217510,
+   2942940
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 10050010,
+   "age": 35
+  },
+  "expected": [
+   3217510,
+   2942940
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 10100000,
+   "age": 35
+  },
+  "expected": [
+   3269500,
+   2977520
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 10850000,
+   "age": 35
+  },
+  "expected": [
+   3650790,
+   3363750
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 20049990,
+   "age": 35
+  },
+  "expected": [
+   6951750,
+   6664710
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 20049995,
+   "age": 35
+  },
+  "expected": [
+   6951750,
+   6664710
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 20049999,
+   "age": 35
+  },
+  "expected": [
+   6951750,
+   6664710
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 20050000,
+   "age": 35
+  },
+  "expected": [
+   6951750,
+   6664710
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 20050004,
+   "age": 35
+  },
+  "expected": [
+   6951750,
+   6664710
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 20050005,
+   "age": 35
+  },
+  "expected": [
+   6951760,
+   6664710
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 20050010,
+   "age": 35
+  },
+  "expected": [
+   6951760,
+   6664710
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 20100000,
+   "age": 35
+  },
+  "expected": [
+   7003750,
+   6699680
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 20850000,
+   "age": 35
+  },
+  "expected": [
+   7783750,
+   7479680
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50049990,
+   "age": 35
+  },
+  "expected": [
+   19256250,
+   18944250
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50049995,
+   "age": 35
+  },
+  "expected": [
+   19256250,
+   18944250
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50049999,
+   "age": 35
+  },
+  "expected": [
+   19256250,
+   18944250
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50050000,
+   "age": 35
+  },
+  "expected": [
+   19256250,
+   18944250
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50050004,
+   "age": 35
+  },
+  "expected": [
+   19256250,
+   18944250
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50050005,
+   "age": 35
+  },
+  "expected": [
+   19256260,
+   18944250
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50050010,
+   "age": 35
+  },
+  "expected": [
+   19256260,
+   18944250
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50100000,
+   "age": 35
+  },
+  "expected": [
+   19308250,
+   18963750
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50850000,
+   "age": 35
+  },
+  "expected": [
+   20088250,
+   19256250
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 74990,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 74995,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 74999,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 75000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 75004,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 75005,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 75010,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 125000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 875000,
+   "age": 35
+  },
+  "expected": [
+   80600,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 374990,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 374995,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 374999,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 375000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 375004,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 375005,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 375010,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 425000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1175000,
+   "age": 35
+  },
+  "expected": [
+   156000,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 474990,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 474995,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 474999,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 475000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 475004,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 475005,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 475010,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 525000,
+   "age": 35
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1275000,
+   "age": 35
+  },
+  "expected": [
+   187200,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 774990,
+   "age": 35
+  },
+  "expected": [
+   59800,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 774995,
+   "age": 35
+  },
+  "expected": [
+   59800,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 774999,
+   "age": 35
+  },
+  "expected": [
+   59800,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 775000,
+   "age": 35
+  },
+  "expected": [
+   59800,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 775004,
+   "age": 35
+  },
+  "expected": [
+   59800,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 775005,
+   "age": 35
+  },
+  "expected": [
+   59800,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 775010,
+   "age": 35
+  },
+  "expected": [
+   59800,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 825000,
+   "age": 35
+  },
+  "expected": [
+   70200,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1575000,
+   "age": 35
+  },
+  "expected": [
+   280800,
+   109200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 874990,
+   "age": 35
+  },
+  "expected": [
+   80600,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 874995,
+   "age": 35
+  },
+  "expected": [
+   80600,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 874999,
+   "age": 35
+  },
+  "expected": [
+   80600,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 875004,
+   "age": 35
+  },
+  "expected": [
+   80600,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 875005,
+   "age": 35
+  },
+  "expected": [
+   80600,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 875010,
+   "age": 35
+  },
+  "expected": [
+   80600,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 925000,
+   "age": 35
+  },
+  "expected": [
+   91000,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1675000,
+   "age": 35
+  },
+  "expected": [
+   312000,
+   124800
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1074990,
+   "age": 35
+  },
+  "expected": [
+   124800,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1074995,
+   "age": 35
+  },
+  "expected": [
+   124800,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1074999,
+   "age": 35
+  },
+  "expected": [
+   124800,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1075000,
+   "age": 35
+  },
+  "expected": [
+   124800,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1075004,
+   "age": 35
+  },
+  "expected": [
+   124800,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1075005,
+   "age": 35
+  },
+  "expected": [
+   124800,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1075010,
+   "age": 35
+  },
+  "expected": [
+   124800,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1125000,
+   "age": 35
+  },
+  "expected": [
+   140400,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1875000,
+   "age": 35
+  },
+  "expected": [
+   374400,
+   166400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1274990,
+   "age": 35
+  },
+  "expected": [
+   187200,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1274995,
+   "age": 35
+  },
+  "expected": [
+   187200,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1274999,
+   "age": 35
+  },
+  "expected": [
+   187200,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1275004,
+   "age": 35
+  },
+  "expected": [
+   187200,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1275005,
+   "age": 35
+  },
+  "expected": [
+   187200,
+   10
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1275010,
+   "age": 35
+  },
+  "expected": [
+   187200,
+   10
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1325000,
+   "age": 35
+  },
+  "expected": [
+   202800,
+   52000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2075000,
+   "age": 35
+  },
+  "expected": [
+   436800,
+   208000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1574990,
+   "age": 35
+  },
+  "expected": [
+   280800,
+   109200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1574995,
+   "age": 35
+  },
+  "expected": [
+   280800,
+   109200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1574999,
+   "age": 35
+  },
+  "expected": [
+   280800,
+   109200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1575004,
+   "age": 35
+  },
+  "expected": [
+   280800,
+   109200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1575005,
+   "age": 35
+  },
+  "expected": [
+   280800,
+   109200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1575010,
+   "age": 35
+  },
+  "expected": [
+   280800,
+   109200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1625000,
+   "age": 35
+  },
+  "expected": [
+   296400,
+   117000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2375000,
+   "age": 35
+  },
+  "expected": [
+   530400,
+   286000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1674990,
+   "age": 35
+  },
+  "expected": [
+   312000,
+   124800
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1674995,
+   "age": 35
+  },
+  "expected": [
+   312000,
+   124800
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1674999,
+   "age": 35
+  },
+  "expected": [
+   312000,
+   124800
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1675004,
+   "age": 35
+  },
+  "expected": [
+   312000,
+   124800
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1675005,
+   "age": 35
+  },
+  "expected": [
+   312000,
+   124800
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1675010,
+   "age": 35
+  },
+  "expected": [
+   312000,
+   124800
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1725000,
+   "age": 35
+  },
+  "expected": [
+   327600,
+   135200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2475000,
+   "age": 35
+  },
+  "expected": [
+   561600,
+   312000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2074990,
+   "age": 35
+  },
+  "expected": [
+   436800,
+   208000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2074995,
+   "age": 35
+  },
+  "expected": [
+   436800,
+   208000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2074999,
+   "age": 35
+  },
+  "expected": [
+   436800,
+   208000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2075004,
+   "age": 35
+  },
+  "expected": [
+   436800,
+   208000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2075005,
+   "age": 35
+  },
+  "expected": [
+   436800,
+   208000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2075010,
+   "age": 35
+  },
+  "expected": [
+   436800,
+   208000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2125000,
+   "age": 35
+  },
+  "expected": [
+   452400,
+   221000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2875000,
+   "age": 35
+  },
+  "expected": [
+   686400,
+   436800
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2474990,
+   "age": 35
+  },
+  "expected": [
+   561600,
+   312000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2474995,
+   "age": 35
+  },
+  "expected": [
+   561600,
+   312000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2474999,
+   "age": 35
+  },
+  "expected": [
+   561600,
+   312000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2475004,
+   "age": 35
+  },
+  "expected": [
+   561600,
+   312000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2475005,
+   "age": 35
+  },
+  "expected": [
+   561600,
+   312000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2475010,
+   "age": 35
+  },
+  "expected": [
+   561600,
+   312000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2525000,
+   "age": 35
+  },
+  "expected": [
+   577200,
+   327600
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 3275000,
+   "age": 35
+  },
+  "expected": [
+   811200,
+   561600
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 797210,
+   "age": 35
+  },
+  "expected": [
+   64420,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 797215,
+   "age": 35
+  },
+  "expected": [
+   64420,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 797219,
+   "age": 35
+  },
+  "expected": [
+   64420,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 797220,
+   "age": 35
+  },
+  "expected": [
+   64420,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 797224,
+   "age": 35
+  },
+  "expected": [
+   64420,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 797225,
+   "age": 35
+  },
+  "expected": [
+   64420,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 797230,
+   "age": 35
+  },
+  "expected": [
+   64420,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 847220,
+   "age": 35
+  },
+  "expected": [
+   74820,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1597220,
+   "age": 35
+  },
+  "expected": [
+   287730,
+   112670
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1345580,
+   "age": 35
+  },
+  "expected": [
+   209220,
+   73400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1345585,
+   "age": 35
+  },
+  "expected": [
+   209220,
+   73410
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1345589,
+   "age": 35
+  },
+  "expected": [
+   209220,
+   73410
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1345590,
+   "age": 35
+  },
+  "expected": [
+   209220,
+   73410
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1345594,
+   "age": 35
+  },
+  "expected": [
+   209220,
+   73410
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1345595,
+   "age": 35
+  },
+  "expected": [
+   209230,
+   73410
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1345600,
+   "age": 35
+  },
+  "expected": [
+   209230,
+   73410
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 1395590,
+   "age": 35
+  },
+  "expected": [
+   224820,
+   81210
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 2145590,
+   "age": 35
+  },
+  "expected": [
+   458820,
+   226350
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 5074990,
+   "age": 35
+  },
+  "expected": [
+   1390990,
+   1123200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 5074995,
+   "age": 35
+  },
+  "expected": [
+   1391000,
+   1123200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 5074999,
+   "age": 35
+  },
+  "expected": [
+   1391000,
+   1123200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 5075000,
+   "age": 35
+  },
+  "expected": [
+   1391000,
+   1123200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 5075004,
+   "age": 35
+  },
+  "expected": [
+   1391000,
+   1123200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 5075005,
+   "age": 35
+  },
+  "expected": [
+   1391010,
+   1123210
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 5075010,
+   "age": 35
+  },
+  "expected": [
+   1391010,
+   1123210
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 5125000,
+   "age": 35
+  },
+  "expected": [
+   1443000,
+   1175200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 5875000,
+   "age": 35
+  },
+  "expected": [
+   1784640,
+   1510080
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 10074990,
+   "age": 35
+  },
+  "expected": [
+   3243490,
+   2951520
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 10074995,
+   "age": 35
+  },
+  "expected": [
+   3243500,
+   2951520
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 10074999,
+   "age": 35
+  },
+  "expected": [
+   3243500,
+   2951520
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 10075000,
+   "age": 35
+  },
+  "expected": [
+   3243500,
+   2951520
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 10075004,
+   "age": 35
+  },
+  "expected": [
+   3243500,
+   2951520
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 10075005,
+   "age": 35
+  },
+  "expected": [
+   3243510,
+   2951530
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 10075010,
+   "age": 35
+  },
+  "expected": [
+   3243510,
+   2951530
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 10125000,
+   "age": 35
+  },
+  "expected": [
+   3295500,
+   3003520
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 10875000,
+   "age": 35
+  },
+  "expected": [
+   3659760,
+   3372720
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 20074990,
+   "age": 35
+  },
+  "expected": [
+   6977740,
+   6673680
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 20074995,
+   "age": 35
+  },
+  "expected": [
+   6977750,
+   6673680
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 20074999,
+   "age": 35
+  },
+  "expected": [
+   6977750,
+   6673680
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 20075000,
+   "age": 35
+  },
+  "expected": [
+   6977750,
+   6673680
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 20075004,
+   "age": 35
+  },
+  "expected": [
+   6977750,
+   6673680
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 20075005,
+   "age": 35
+  },
+  "expected": [
+   6977760,
+   6673690
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 20075010,
+   "age": 35
+  },
+  "expected": [
+   6977760,
+   6673690
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 20125000,
+   "age": 35
+  },
+  "expected": [
+   7029750,
+   6725680
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 20875000,
+   "age": 35
+  },
+  "expected": [
+   7809750,
+   7505680
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50074990,
+   "age": 35
+  },
+  "expected": [
+   19282240,
+   18954000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50074995,
+   "age": 35
+  },
+  "expected": [
+   19282250,
+   18954000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50074999,
+   "age": 35
+  },
+  "expected": [
+   19282250,
+   18954000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50075000,
+   "age": 35
+  },
+  "expected": [
+   19282250,
+   18954000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50075004,
+   "age": 35
+  },
+  "expected": [
+   19282250,
+   18954000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50075005,
+   "age": 35
+  },
+  "expected": [
+   19282260,
+   18954000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50075010,
+   "age": 35
+  },
+  "expected": [
+   19282260,
+   18954000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50125000,
+   "age": 35
+  },
+  "expected": [
+   19334250,
+   18973500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "salary": 50875000,
+   "age": 35
+  },
+  "expected": [
+   20114250,
+   19266000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 59,
+   "salary": 350000
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 59,
+   "salary": 550010
+  },
+  "expected": [
+   13000,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 59,
+   "salary": 1050000
+  },
+  "expected": [
+   117000,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 59,
+   "salary": 3200000
+  },
+  "expected": [
+   787800,
+   538200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 60,
+   "salary": 350000
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 60,
+   "salary": 550010
+  },
+  "expected": [
+   10400,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 60,
+   "salary": 1050000
+  },
+  "expected": [
+   114400,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 60,
+   "salary": 3200000
+  },
+  "expected": [
+   785200,
+   538200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 79,
+   "salary": 350000
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 79,
+   "salary": 550010
+  },
+  "expected": [
+   10400,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 79,
+   "salary": 1050000
+  },
+  "expected": [
+   114400,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 79,
+   "salary": 3200000
+  },
+  "expected": [
+   785200,
+   538200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 80,
+   "salary": 350000
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 80,
+   "salary": 550010
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 80,
+   "salary": 1050000
+  },
+  "expected": [
+   104000,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 80,
+   "salary": 3200000
+  },
+  "expected": [
+   774800,
+   538200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "c": 149900
+  },
+  "expected": [
+   460230,
+   266500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "c": 150000
+  },
+  "expected": [
+   460200,
+   266500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "c": 150100
+  },
+  "expected": [
+   460200,
+   266500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": true,
+   "nps": 49900
+  },
+  "expected": [
+   491430,
+   266500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": true,
+   "nps": 50000
+  },
+  "expected": [
+   491400,
+   266500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": true,
+   "nps": 50100
+  },
+  "expected": [
+   491400,
+   266500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "health": 24900
+  },
+  "expected": [
+   499230,
+   266500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "health": 25000
+  },
+  "expected": [
+   499200,
+   266500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "health": 25100
+  },
+  "expected": [
+   499200,
+   266500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "parents": 24900
+  },
+  "expected": [
+   499230,
+   266500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "parents": 25000
+  },
+  "expected": [
+   499200,
+   266500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "parents": 25100
+  },
+  "expected": [
+   499200,
+   266500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": true,
+   "parents": 49900
+  },
+  "expected": [
+   491430,
+   266500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": true,
+   "parents": 50000
+  },
+  "expected": [
+   491400,
+   266500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": true,
+   "parents": 50100
+  },
+  "expected": [
+   491400,
+   266500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "interest": 199900
+  },
+  "expected": [
+   444630,
+   266500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "interest": 200000
+  },
+  "expected": [
+   444600,
+   266500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2300000,
+   "senior": false,
+   "interest": 200100
+  },
+  "expected": [
+   444600,
+   266500
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 0,
+   "metro": true
+  },
+  "expected": [
+   413400,
+   192400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 60000,
+   "metro": true
+  },
+  "expected": [
+   413400,
+   192400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 60010,
+   "metro": true
+  },
+  "expected": [
+   413400,
+   192400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 200000,
+   "metro": true
+  },
+  "expected": [
+   369720,
+   192400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 400000,
+   "metro": true
+  },
+  "expected": [
+   319800,
+   192400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 0,
+   "metro": false
+  },
+  "expected": [
+   413400,
+   192400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 60000,
+   "metro": false
+  },
+  "expected": [
+   413400,
+   192400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 60010,
+   "metro": false
+  },
+  "expected": [
+   413400,
+   192400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 200000,
+   "metro": false
+  },
+  "expected": [
+   369720,
+   192400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 35,
+   "salary": 2000000,
+   "basic": 600000,
+   "hra": 350000,
+   "rent": 400000,
+   "metro": false
+  },
+  "expected": [
+   338520,
+   192400
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 60,
+   "salary": 549990
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 60,
+   "salary": 1950000,
+   "health": 49990
+  },
+  "expected": [
+   379600,
+   182000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 60,
+   "salary": 549995
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 60,
+   "salary": 1950000,
+   "health": 49995
+  },
+  "expected": [
+   379600,
+   182000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 60,
+   "salary": 550000
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 60,
+   "salary": 1950000,
+   "health": 50000
+  },
+  "expected": [
+   379600,
+   182000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 60,
+   "salary": 550004
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 60,
+   "salary": 1950000,
+   "health": 50004
+  },
+  "expected": [
+   379600,
+   182000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 60,
+   "salary": 550005
+  },
+  "expected": [
+   10400,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 60,
+   "salary": 1950000,
+   "health": 50005
+  },
+  "expected": [
+   379600,
+   182000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 60,
+   "salary": 1950000,
+   "health": 50010
+  },
+  "expected": [
+   379600,
+   182000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 80,
+   "salary": 549990
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 80,
+   "salary": 1950000,
+   "health": 49990
+  },
+  "expected": [
+   369200,
+   182000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 80,
+   "salary": 549995
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 80,
+   "salary": 1950000,
+   "health": 49995
+  },
+  "expected": [
+   369200,
+   182000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 80,
+   "salary": 550000
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 80,
+   "salary": 1950000,
+   "health": 50000
+  },
+  "expected": [
+   369200,
+   182000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 80,
+   "salary": 550004
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 80,
+   "salary": 1950000,
+   "health": 50004
+  },
+  "expected": [
+   369200,
+   182000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 80,
+   "salary": 550005
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 80,
+   "salary": 1950000,
+   "health": 50005
+  },
+  "expected": [
+   369200,
+   182000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 80,
+   "salary": 1950000,
+   "health": 50010
+  },
+  "expected": [
+   369200,
+   182000
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 239900,
+   "rent": 500000,
+   "metro": false
+  },
+  "expected": [
+   291750,
+   161200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 330000,
+   "rent": 299900,
+   "metro": false
+  },
+  "expected": [
+   291750,
+   161200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 240000,
+   "rent": 500000,
+   "metro": false
+  },
+  "expected": [
+   291720,
+   161200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 330000,
+   "rent": 300000,
+   "metro": false
+  },
+  "expected": [
+   291720,
+   161200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 240100,
+   "rent": 500000,
+   "metro": false
+  },
+  "expected": [
+   291720,
+   161200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 330000,
+   "rent": 300100,
+   "metro": false
+  },
+  "expected": [
+   291720,
+   161200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 299900,
+   "rent": 500000,
+   "metro": true
+  },
+  "expected": [
+   273030,
+   161200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 330000,
+   "rent": 359900,
+   "metro": true
+  },
+  "expected": [
+   273030,
+   161200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 300000,
+   "rent": 500000,
+   "metro": true
+  },
+  "expected": [
+   273000,
+   161200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 330000,
+   "rent": 360000,
+   "metro": true
+  },
+  "expected": [
+   273000,
+   161200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 300100,
+   "rent": 500000,
+   "metro": true
+  },
+  "expected": [
+   273000,
+   161200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 39,
+   "salary": 1850000,
+   "basic": 600000,
+   "hra": 330000,
+   "rent": 360100,
+   "metro": true
+  },
+  "expected": [
+   273000,
+   161200
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 28,
+   "salary": 0
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 28,
+   "salary": 1
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 28,
+   "salary": 24999
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 28,
+   "salary": 49999
+  },
+  "expected": [
+   0,
+   0
+  ]
+ },
+ {
+  "year": 2025,
+  "input": {
+   "age": 28,
+   "salary": 74999
+  },
+  "expected": [
+   0,
+   0
+  ]
+ }
+]

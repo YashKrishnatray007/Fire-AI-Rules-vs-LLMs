@@ -1,0 +1,50 @@
+900000|My salary is 9 LPA, age 29, no deductions
+1200000|Meri saalana salary 12 lakh hai, umar 32, bas itna
+850000|Annual gross 8,50,000 age 40 no claims
+2500000|Pay 25 LPA age 58 80C 150k NPS 50k nothing else
+1500000|Annual salary 15 lakh age 42 health 25000 parents 50k senior parents no other claims
+1800000|Salary 18 LPA age 31 basic 8 lakh hra 3 lakh rent 240k metro nothing else
+700000|Age 60 yearly salary INR 700000 no claims
+800000|Age 80 annual salary 8L no deductions
+1275000|salary 12.75 lpa age 44 no claims
+500000|Mera saalana vetan 5 lac hai umar 26 bas itna
+2200000|Annual salary 22 lakh age 50 interest 2L nothing else
+3000000|Annual salary 30L age 35 80CCD(1B) 50k nothing else
+12000000|Annual gross 1.2 crore age 39 no deductions
+640000|annual pay 640k age 28 no claims
+1000000|Age 45, salary 10 LPA, parents 20k younger parents nothing else
+1100000|Saalana salary 11 lakh umar 38 basic 6L HRA 2L kiraya 1L non-metro bas itna
+925000|Salary 9.25 LPA, age 26, no claims!
+2000000|Compare tax annual salary 20L age 57 no deductions
+750000|Annual salary ₹750000 age 30 nothing else
+1400000|Age 31 salary 14 LPA and 80c 1.5L no other claims
+?|How much tax do I owe?
+?|Salary 10 LPA no claims
+?|Age 42 rent 25000
+?|I earn good money
+?|Salary 12 LPA or 15 LPA age 31 no claims
+?|Annual salary 12L salary 15L age 35 no claims
+?|Annual salary 10L age 31 age 32 no deductions
+?|Salary 9 LPA age 30
+?|Mujhe tax bachana hai
+?|Salary 50000 monthly age 35 no claims
+?|Salary 11 LPA age 25 HRA 2L nothing else
+?|Age 24 salary 10L no claims
+?|Annual salary 10L age 31 parents 40k nothing else
+?|Age 31 salary 8 LPA 80C 10k no deductions
+?|CTC is 24 LPA, variable pay unknown
+?|Salary 8 LPA age 29 NPS maybe 40k nothing else
+?|Annual salary -8L age 27 no claims
+?|Salary 10 LPA age 140 no claims
+?|Annual salary 10L age 34 basic 8L HRA 4L rent 2L metro nothing else
+?|Annual salary 16L age 40 rent 2L HRA 3L basic 8L nothing else
+?|I am an NRI, salary 15 LPA age 31 no claims
+?|salary 20 lpa age 22 stocks 3L nothing else
+?|Annual salary 6L age 22 business income 20000 no claims
+?|Age 37 salary 14 LPA hra 1L metro non-metro nothing else
+?|annual salary 20L age 45 health 20k health 40k nothing else
+?|Annual salary 10L age 30 80D 25k nothing else
+?|Annual salary 9L age 30 interest 2L rented property nothing else
+?|salary 9 lpa age 32 parents 10k senior parents younger parents nothing else
+?|Age 36 yearly pay 10 lakh plus DA no deductions
+?|Umar 40, kiraya 20 hazaar
