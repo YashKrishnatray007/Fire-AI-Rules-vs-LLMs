@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Decision Lab · Yash</title>
+<style>
+:root{--ink:#152941;--mute:#5a6c80;--line:#dce3eb;--green:#08695a;--mint:#d2f8e6;--blue:#2456bd}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:15px/1.48 "Segoe UI",Arial,sans-serif;background:#f3f6fa}
+button,input,textarea,select{font:inherit;color:inherit}button,select,summary,a{cursor:pointer}
+header{background:#11253e;color:white}main,.bar{max-width:1220px;margin:auto;padding:0 4%}
+.bar,.row,nav,.spread{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.bar{height:74px;justify-content:space-between}.brand{font-weight:680;font-size:19px;letter-spacing:-.5px;display:flex;align-items:center;gap:12px}
+.logo{display:flex;gap:3px;align-items:end;transform:skew(-13deg)}.logo i{width:7px;border-radius:2px;background:#7ee9bf;height:13px}.logo i+i{height:22px}.logo i+i+i{height:29px;background:white}
+.online{font-size:13px;color:#c1d3e6}.online:before{content:"";display:inline-block;width:8px;height:8px;border-radius:100%;background:#85e7b9;margin-right:8px}
+nav{gap:6px}button,a.action{background:white;border:1px solid var(--line);border-radius:8px;font-weight:600;padding:9px 14px;text-decoration:none;font-size:14px}
+nav button{color:#bbcde1;background:transparent;border:0;padding:10px 18px}nav button[aria-pressed=true]{color:#fff;background:#2e4662}
+nav button span{color:#85e7b9;margin-right:8px}button:hover,a:hover{filter:brightness(.95);box-shadow:0 0 0 2px #65a4dc55}button:focus-visible,summary:focus-visible{outline:3px solid #459dea}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3.2vw,38px);letter-spacing:-1.3px;line-height:1.23;margin:6px 0}h2{font-size:18px;letter-spacing:-.4px}p,small{color:var(--mute)}small{font-size:13px}.spread{justify-content:space-between}
+.intro{margin:32px 0 24px}.eyebrow{font-weight:700;letter-spacing:1.6px;font-size:11px;color:var(--green);text-transform:uppercase}
+.layout{display:grid;grid-template-columns:minmax(300px,37fr) minmax(0,63fr);gap:20px;align-items:start}
+.panel{background:white;border:1px solid var(--line);padding:22px;border-radius:16px;box-shadow:0 4px 10px #26426304;margin-bottom:16px}
+label{display:block;font-size:13px;font-weight:650;margin:16px 0 6px}textarea,select,input:not([type=range]){display:block;width:100%;border:1px solid #c8d2de;border-radius:8px;padding:10px;background:#fbfcfe;font-size:14px}textarea{min-height:121px;resize:vertical;line-height:1.6}input[type=range]{width:100%;accent-color:var(--green)}.half{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.primary{background:#106e60;color:white;border:0;width:100%;margin-top:20px;padding:13px 14px;font-size:15px}.primary:after{content:" →";margin-left:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chips button,.subnav button{background:#f3f6fa;font-size:12px;padding:6px 9px;color:#33526c}
+.subnav{display:flex;gap:5px;background:#f0f4f8;padding:4px;border-radius:9px;margin-top:16px}.subnav button{flex:1;border:1px solid transparent}.subnav button[aria-pressed=true]{background:white;border-color:#dce3eb;color:#103c69}
+summary{font-weight:600;font-size:14px}details p,details small{margin-top:10px;display:block}details+details{margin-top:14px}.hero{background:#102e45;color:white;border:0;position:relative;overflow:hidden}
+.hero .eyebrow{color:#87eac4}.hero p{color:#d2e3f2;font-size:14px}.hero h2{font-size:29px;letter-spacing:-1px;margin:5px 0}.hero .tag{background:#21495b;color:#b7eedf}.tag{border-radius:30px;background:#edf3fb;color:#315479;padding:5px 11px;font-size:12px;font-weight:650;white-space:nowrap}
+.metric{margin-top:17px}.money{font-weight:650;font-size:18px;font-variant-numeric:tabular-nums}.track{height:10px;border-radius:4px;background:#e9eef5;margin:7px 0 5px;overflow:hidden}.fill{height:100%;background:#839bb9;border-radius:4px}.win .fill{background:#0f927a}.win .money{color:var(--green)}
+table{width:100%;border-collapse:collapse;font-size:13px;text-align:left;font-variant-numeric:tabular-nums;margin-top:12px}th,td{padding:10px 5px;border-bottom:1px solid #e6ebf1;vertical-align:top}th{font-size:12px;font-weight:600;color:var(--mute)}.numeric :is(td,th):not(:first-child){text-align:right}tr:last-child td{border:0}.scroll{overflow:auto;max-height:340px}.scroll th{position:sticky;top:0;background:white}
+.hint{font-size:13px;color:var(--mute);margin-top:12px}.callout{background:#fff6dc;padding:15px;border-radius:10px;color:#7e4b0f;overflow-wrap:anywhere}.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.mini div{padding:12px;background:#f1f5f9;border-radius:9px}.mini strong{display:block;font-size:21px}.mini .best{background:#def6eb;color:var(--green)}
+a{color:#175a96}.link{background:transparent;color:#2456a8;border:none;font-size:13px;padding:5px}.spaced{margin-top:17px}.subtle{font-size:13px;padding-top:10px}footer{border-top:1px solid var(--line);margin:16px 0;padding:18px 0;color:var(--mute);font-size:13px}pre{white-space:pre-wrap}
+[hidden]{display:none!important}
+@media(max-width:820px){.layout{grid-template-columns:1fr}.bar{height:auto;padding-block:16px}.online{display:none}.panel{padding:17px}.intro{margin:22px 0 18px}.hero h2{font-size:24px}.mini div{padding:8px}.mini strong{font-size:17px}}
+@media(max-width:580px){nav{width:100%}nav button{flex:1;padding:9px 3px}.bar{gap:14px}.mini{gap:5px}.half{gap:6px}.intro p{font-size:14px}.result{min-width:0}.panel{border-radius:12px}main{padding:0 12px}}
+@media print{details>*,details{display:block!important}header,aside,button,.intro .row,footer{display:none}.layout{display:block}.panel{break-inside:avoid}.scroll{max-height:none}.hero,.hero p,.hero .eyebrow{color:black}body{background:white}}
+</style></head>
+<body><header><div class="bar"><div class="brand"><div class="logo" aria-hidden="true"><i></i><i></i><i></i></div>Decision Lab</div>
+<nav><button id="a" aria-pressed="true"><span>A</span> Salary tax</button><button id="b" aria-pressed="false"><span>B</span> Data quality</button></nav><div class="online">Local session</div></div></header>
+<main><div class="spread intro"><div><div class="eyebrow" id="label"></div><h1 id="title"></h1><p id="sub"></p></div><div class="row"><button id="save">Export JSON</button><button id="print">Print report</button></div></div>
+<div class="layout"><aside>
+<section id="tax" class="panel"><h2>Salary details</h2>
+<div class="half"><div><label for="year">Financial year</label><select id="year"><option value="2024">2024–25</option><option value="2025">2025–26</option></select></div>
+<div><label for="engine">Policy</label><select id="engine"><option value="hand">Hand-coded</option><option value="compiled">Compiled</option></select></div></div>
+<label for="text">Annual income and claims</label><textarea id="text">Salary 18 LPA age 31 basic 8 lakh hra 3 lakh rent 240k metro 80C 150k NPS 50k nothing else</textarea>
+<div class="chips" id="examples"></div><p class="hint">Use annual amounts. Include age and end with “nothing else” to confirm all claims.</p>
+<button class="primary" id="compare">Compare regimes</button>
+<details class="spaced"><summary>What can I enter?</summary><p>Salary includes HRA. Use age at financial year end. Add basic, HRA, rent and metro or non-metro together. Use eligible 80C, extra NPS, health, parents and interest amounts only.</p><p>For parental premiums, include “senior parents” or “younger parents”. Interest assumes a qualifying self-occupied home loan.</p></details></section>
+<section id="quality" class="panel" hidden><h2>Check a batch</h2><div class="subnav"><button id="test" aria-pressed="true">Inject a fault</button><button id="upload" aria-pressed="false">Audit CSV</button></div>
+<div id="sim"><label for="kind">Fault type</label><select id="kind"></select>
+<label for="batch">NYC 311 sample</label><select id="batch"></select>
+<div class="spread"><label for="rate">Injection rate</label><strong id="pct">10%</strong></div><input id="rate" type="range" min="1" max="50" value="10">
+<p id="scope" class="hint"></p></div>
+<div id="fileBox" hidden><label for="file">NYC 311 CSV</label><input type="file" id="file" accept=".csv,text/csv"><p class="hint">UTF-8, up to 5,000 records and 3.8 MB. Audited in memory on this computer.</p><p class="hint"><a href="/sample.csv" download="nyc-example.csv">Download example with five date errors</a></p></div>
+<button id="audit" class="primary">Run checks</button>
+</section>
+<section class="panel"><details><summary>How to read this result</summary><p id="guide"></p></details></section>
+</aside><div id="out" class="result" aria-live="polite"></div></div>
+<footer class="spread"><span>Yash &nbsp; / &nbsp; Fire AI take-home</span><span>Local computation · No model calls in this demo</span></footer></main>
+<script>
+const $=id=>document.getElementById(id),out=$('out'),money=n=>'₹'+Number(n).toLocaleString('en-IN',{maximumFractionDigits:4}),pct=(n,d)=>d?(100*n/d).toFixed(1)+'%':'—'
+const fy=y=>y+'–'+String(+y+1).slice(-2)
+const names={schema:'Renamed column',type:'Numeric string',date:'Date format switch',swap:'Coordinate swap',exact:'Exact duplicate',near:'Near duplicate',nulls:'Agency null spike',chronology:'Reversed dates',zip:'ZIP mismatch',category:'Complaint mismatch',resolution:'Status conflict',pii:'Personal data'}
+const fields={salary:'Gross salary',age:'Age',basic:'Qualifying basic',hra:'HRA received',rent:'Rent',metro:'Metro',c:'80C',nps:'Extra NPS',interest:'Interest',health:'Health',parents:'Parents',senior:'Senior parent'}
+let version=0,report=null,tax=true,upload=false
+function add(parent,tag,text='',css=''){const e=document.createElement(tag);e.textContent=text;e.className=css;parent.append(e);return e}
+function panel(title,cls=''){const p=add(out,'section','','panel '+cls);if(title)add(p,'h2',title);return p}
+function spread(p,left,right,cls=''){const r=add(p,'div','','spread '+cls);add(r,'b',left);add(r,'span',right,'tag');return r}
+function table(p,headers,rows,numeric=false){const box=add(p,'div','','scroll'),t=add(box,'table','',numeric?'numeric':''),h=add(add(t,'thead'),'tr');headers.forEach(x=>add(h,'th',x));const body=add(t,'tbody');for(const row of rows){const tr=add(body,'tr');row.forEach(v=>add(tr,'td',v))}}
+function hero(label,title,body){const p=panel('','hero');add(p,'div',label,'eyebrow');add(p,'h2',title);add(p,'p',body)}
+function metric(p,label,value,fraction,win,subtitle){const item=add(p,'div','','metric'+(win?' win':'')),r=add(item,'div','','spread');add(r,'b',label);add(r,'span',value,'money');add(add(item,'div','','track'),'div','','fill').style.width=100*fraction+'%';add(item,'small',subtitle)}
+function renderTax(r){
+ const win=r.choose,now=r[win==='tie'?'new':win],c=r.comparison
+ hero('FY '+fy(r.fy)+'  /  '+(win==='tie'?'Equal tax':win+' regime recommended'),win==='tie'?'Both regimes cost the same':'Save '+money(r.savings)+' a year','Annual tax payable is '+money(now.payable)+' including cess. Gross salary is '+money(now.gross)+'.')
+ const p=panel('Annual tax comparison'),max=Math.max(r.old.payable,r.new.payable,1)
+ for(const k of ['old','new'])metric(p,k==='old'?'Old regime':'New regime',money(r[k].payable),r[k].payable/max,k===win,'Taxable income '+money(r[k]['288A']))
+ const delta=r.new.payable-c.new
+ add(p,'p','With the same inputs in FY '+fy(c.fy)+', new-regime tax is '+money(c.new)+'. '+(delta?'The selected year costs '+money(Math.abs(delta))+(delta>0?' more.':' less.'):'The amount is unchanged.'),'hint')
+ const q=panel('Calculation breakdown'), rows=[]
+ function pair(name,fn){rows.push([name,...[r.old,r.new].map(x=>money(fn(x)))])}
+ pair('Gross salary',x=>x.gross)
+ for(const k of Object.keys(r.old.deductions))if(+r.old.deductions[k]||+r.new.deductions[k])pair('Less · '+k,x=>x.deductions[k]||0)
+ pair('Taxable · 288A',x=>x['288A'])
+ pair('Slab tax',x=>Object.values(x['First Schedule']||x['115BAC']).reduce((a,b)=>a+Number(b),0))
+ for(const k of ['87A','87A relief','Finance Act surcharge','surcharge relief','Finance Act cess','288B adjustment','payable'])pair((['87A','87A relief','surcharge relief'].includes(k)?'Less · ':'')+k,x=>x[k])
+ table(q,['Component','Old','New'],rows,true)
+ const d=add(q,'details','','spaced');add(d,'summary','Slab calculations');for(const k of ['old','new'])table(d,[k==='old'?'Old · First Schedule':'New · 115BAC','Tax'],Object.entries(r[k]['First Schedule']||r[k]['115BAC']).map(([key,val])=>[key,money(val)]),true)
+ const inputs=add(q,'details');add(inputs,'summary','Review interpreted inputs');table(inputs,['Field','Value'],Object.entries(r.inputs).map(([k,v])=>[fields[k],typeof v==='boolean'?(v?'Yes':'No'):k==='age'?v:money(v)]),true)
+}
+function renderQuality(r){
+ if(upload){
+ hero('Local audit',r.flagged+' of '+r.rows+' records flagged',r.details.length+' alerts across all checks. Review these before publishing the batch.')
+ const p=panel('Checks by issue');table(p,['Check','Alerts'],Object.entries(r.counts).map(([k,n])=>[names[k],n]),true)
+ const d=panel('Review queue');table(d,['Record','Check','Reason'],r.details.slice(0,200).map(x=>[x.row,names[x.kind],x.reason]));add(d,'p','First 200 alerts shown. Export JSON for the complete list. Record numbers exclude the header.','hint');return}
+ const h=r[2]
+ hero('Hybrid  /  '+names[$('kind').value],h.hits+' of '+h.total+' changes caught',h.false+(h.false===1?' alert':' alerts')+' on 100 unchanged control records. Missed changes in the test batch — '+(h.total-h.hits)+'.')
+ const p=panel('Detection by method')
+ for(const m of r)metric(p,({rule:'Rules',stat:'Statistical',hybrid:'Hybrid'})[m.method],pct(m.hits,m.total),m.hits/m.total,m===h,m.hits+' caught · '+m.extra+' alerts on untouched rows · '+m.false+' control alerts')
+ const d=panel('Hybrid review queue');add(d,'p','Record numbers start at 1. Source values are withheld.','hint')
+ table(d,['Record','Outcome','Changed fields','Evidence'],h.details.map(x=>[x.row,!x.changed?'Review':x.reason==='Missed'?'Missed':'Caught',x.fields.join(', ')||'—',x.reason]))
+}
+function clear(){version++;report=null;$('save').disabled=$('print').disabled=true;out.replaceChildren()}
+async function run(){
+ clear();const id=version;const data={};add(out,'p','Running checks…','panel')
+ try{
+ if(!tax&&upload){const f=$('file').files[0];if(!f)throw Error('Choose a CSV file first.');if(f.size>3800000)throw Error('Select a CSV smaller than 3.8 MB.');data.csv=await f.text()}
+ else for(const k of tax?['text','year','engine']:['kind','rate','batch'])data[k]=$(k).value
+ const res=await fetch('/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+ const r=await res.json();if(version!==id)return;out.replaceChildren()
+ if(r.question||!res.ok)throw Error(r.question||'Unable to process this request.')
+ if(tax)renderTax(r);else renderQuality(r)
+ report={mode:tax?'salary':upload?'csv':'injection',settings:tax?{engine:data.engine}:upload?{}:data,result:r}
+ $('save').disabled=$('print').disabled=false
+ }catch(err){if(id!==version)return;out.replaceChildren();const p=panel(tax?'Please clarify':'Check your input');add(p,'p',err.message,'callout spaced')}
+}
+function mode(isTax){
+ tax=isTax
+ $('tax').hidden=!tax;$('quality').hidden=tax
+ $('a').setAttribute('aria-pressed',tax);$('b').setAttribute('aria-pressed',!tax)
+ $('label').textContent=tax?'India  /  Salary income':'NYC 311  /  2023'
+ $('title').textContent=tax?'Compare tax regimes':'Test data quality'
+ $('sub').textContent=tax?'Compare annual liability for a resident salaried individual.':'Inspect detection and false alarms across 12 quality checks.'
+ $('guide').textContent=tax?'The cheaper regime is selected after rebate, surcharge relief, cess and rounding. Compare the deductions and slab calculations below. This demonstration assumes eligible claims and is not filing advice.':'Recall counts correctly flagged changes. A control alert is a flag on a presumed clean row. This demo shows one batch. The benchmark report covers 25 batches.'
+ if(tax)run();else setUpload(false)
+}
+function setUpload(value){upload=value;$('sim').hidden=value;$('fileBox').hidden=!value;$('test').setAttribute('aria-pressed',!value);$('upload').setAttribute('aria-pressed',value)
+ if(value){clear();const p=panel('Audit your own NYC 311 records');add(p,'p','Choose a CSV with the same headers as the example. The export contains record numbers and reasons only.','hint')}else run()}
+for(const [k,v] of Object.entries(names))$('kind').add(new Option(v,k))
+$('kind').value='category'
+for(let i=1;i<=25;i++)$('batch').add(new Option('Batch '+String(i).padStart(2,'0')+' · 100 records',i))
+function scope(){const kind=$('kind').value;$('rate').disabled=kind==='schema';$('pct').textContent=kind==='schema'?'100%':$('rate').value+'%';$('scope').textContent=kind==='schema'?'A column rename affects every record.':kind==='nulls'?'Limited to the largest agency. Small changes can fall below the spike threshold.':'Each method sees the same changes and unchanged control batch.'}
+scope()
+const first=$('text').value
+for(const [label,value] of Object.entries({'HRA + NPS':first,'Hinglish':'Meri saalana salary 12 lakh hai, umar 32, bas itna','Old wins':'Salary 10 LPA age 35 basic 5L hra 2L rent 3L metro interest 2L 80C 1L nothing else','Rebate':'Salary 12.85 LPA age 35 no claims','Missing age':'My salary is 9 LPA, no claims'})){
+ const b=add($('examples'),'button',label);b.onclick=()=>{$('text').value=value;if(label==='Rebate')$('year').value='2025';if(label==='Old wins')$('year').value='2024';run()}}
+$('a').onclick=()=>mode(true);$('b').onclick=()=>mode(false);$('test').onclick=()=>setUpload(false);$('upload').onclick=()=>setUpload(true)
+$('compare').onclick=$('audit').onclick=run
+$('rate').oninput=scope
+for(const k of ['kind','rate','year','batch','engine'])$(k).onchange=()=>{scope();run()}
+$('text').oninput=()=>{clear();panel('Select Compare regimes to update the result.')}
+$('file').onchange=()=>{clear();panel('Select Run checks to audit the file.')}
+$('print').onclick=()=>window.print()
+$('save').onclick=()=>{if(!report)return;const link=document.createElement('a'),url=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}));link.href=url;link.download=report.mode+'-report.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+mode(true)
+</script></body></html>
